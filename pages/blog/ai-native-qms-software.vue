@@ -78,7 +78,8 @@
                   bolted onto a document archive. 4ES Hub is that app: easier
                   ISO 9001 / 14001 / 45001 implementation, document control,
                   competency-based training, AI risk management, and audit
-                  readiness in one platform from $399/month.
+                  readiness in one open-source platform. The software is free,
+                  and you keep your own data.
                 </p>
               </section>
 
@@ -149,7 +150,8 @@
               <p>
                 The certificate still comes from an accredited body. 4ES Hub
                 is the AI-native app you run before, during, and after that
-                audit. Try it free; full platform $399/month.
+                audit. The software is open source and free, and you keep your
+                own data.
               </p>
 
               <h2 id="faq">Frequently asked questions</h2>
@@ -255,7 +257,7 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "How much does 4ES Hub cost?",
       answer:
-        "The full platform is $399 per month with AI included. You can try it free before you pay for a certification audit.",
+        "The software is open source and free. You keep your own data. The certification audit is still paid to an accredited certification body.",
     },
   ],
 });

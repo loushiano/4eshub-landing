@@ -78,7 +78,8 @@
                   Stage 2 fails on records—not on missing clauses. 4ES Hub
                   makes ISO 9001 easier by drafting the system with ISO-trained
                   AI, then running document control, competency training, risk,
-                  and audits in one app from $399/month.
+                  and audits in one open-source app. The software is free, and
+                  you keep your own data.
                 </p>
               </section>
 
@@ -146,7 +147,8 @@
                 <NuxtLink to="/blog/iso-document-control-software" class="text-primary-600 hover:text-primary-700 font-medium">document control</NuxtLink>,
                 <NuxtLink to="/blog/competency-based-training-iso" class="text-primary-600 hover:text-primary-700 font-medium">competency-based training</NuxtLink>,
                 <NuxtLink to="/blog/ai-risk-management-iso" class="text-primary-600 hover:text-primary-700 font-medium">AI-assisted risk management</NuxtLink>,
-                and internal audit evidence. Full platform is $399/month. The
+                and internal audit evidence. The software is open source and
+                free, and you keep your own data. The
                 accredited certification body still issues the certificate; we
                 make the implementation and the surveillance years cheaper.
               </p>
@@ -254,7 +256,7 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "How does 4ES Hub make ISO 9001 easier?",
       answer:
-        "4ES Hub is an AI-native QMS. It drafts ISO documented information, then keeps document control, competency-based training, risk management, and audit evidence in one app from $399/month so implementation is operational, not a binder project.",
+        "4ES Hub is an open-source, free QMS. It drafts ISO documented information, then keeps document control, competency-based training, risk management, and audit evidence in one app. You keep your own data. Implementation stays operational, not a binder project.",
     },
   ],
 });

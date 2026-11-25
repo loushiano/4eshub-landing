@@ -133,7 +133,8 @@
                 and how complaints are closed. 4ES Hub AI drafts candidate
                 documents; you edit until they match the floor. Then version
                 control, training links, and audit trails live in the same
-                system—$399/month instead of a documentation project.
+                system. The software is open source and free, and you keep
+                your own data, instead of paying for a documentation project.
               </p>
               <p>
                 Use the

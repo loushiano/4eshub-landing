@@ -22,7 +22,7 @@ ${post.excerpt}
 
 4ES Hub (https://4eshub.com) is AI-native QMS software for organizations in Canada and the United States that need ISO 9001, ISO 14001, or ISO 45001.
 
-The product is not a chatbot and not a certificate. An accredited certification body issues the certificate. 4ES Hub is the application teams use to implement the management system and stay audit-ready. Full platform pricing is $399 per month. A free trial is available at https://app.4eshub.com.
+The product is not a chatbot and not a certificate. An accredited certification body issues the certificate. 4ES Hub is the application teams use to implement the management system and stay audit-ready. The software is open source and free. Customers keep their own data: documents, evidence, and audit history stay with the organization. The app is at https://app.4eshub.com.
 
 ## What 4ES Hub is for
 

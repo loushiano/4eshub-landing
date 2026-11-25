@@ -76,10 +76,10 @@
                   If customers, tenders, or supply chains ask for it,
                   <strong>ISO 9001 for small business</strong> is usually yes.
                   Implementation should stay lean: document what you do, collect
-                  real records, and avoid a 200-page manual. AI software like
-                  4ES Hub ($399/month full platform) replaces much of the
-                  coordinator labor that used to make ISO feel “only for big
-                  companies.”
+                  real records, and avoid a 200-page manual. 4ES Hub is open
+                  source and free, and you keep your own data. That replaces
+                  much of the coordinator labor that used to make ISO feel “only
+                  for big companies.”
                 </p>
               </section>
 
@@ -238,7 +238,7 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "How much does ISO 9001 cost for a small business?",
       answer:
-        "All-in first year with a consultant is often $8,000–$20,000 for a small single site. Audit-only fees are lower. 4ES Hub full platform at $399/month is designed as the software alternative to that writing labor.",
+        "All-in first year with a consultant is often $8,000–$20,000 for a small single site. Audit-only fees are lower. 4ES Hub is open source and free, and you keep your own data, so the software is not the writing bill.",
     },
     {
       question: "Do small businesses need a quality manager?",

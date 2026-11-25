@@ -305,7 +305,8 @@
               <p>
                 When you still want a second pair of eyes or a certification
                 body, 4ES Hub can introduce partners. We implement the system.
-                We do not issue the certificate. Full platform is $399/month
+                We do not issue the certificate. The software is open source
+                and free, and you keep your own data.
                 with AI included, which is the economics of “AI for the
                 draft, expert for the judgment” instead of paying both as
                 billable writing. Compare the numbers in
@@ -401,7 +402,7 @@
 const headline =
   "AI helps you implement ISO. You still need an expert’s opinion.";
 const description =
-  "AI is useful for ISO 9001, 14001, and 45001 drafts. An expert still has to review context, clause fit, and evidence. See how 4ES Hub keeps both in one QMS from $399/month.";
+  "AI is useful for ISO 9001, 14001, and 45001 drafts. An expert still has to review context, clause fit, and evidence. 4ES Hub is open source and free, and you keep your own data.";
 
 const { faqItems } = useBlogArticleSeo({
   slug: "ai-iso-still-needs-an-expert",

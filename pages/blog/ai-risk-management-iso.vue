@@ -141,7 +141,8 @@
                 surveillance is not a reconstruction project.
               </p>
               <p>
-                Full platform is $399/month. The certification body still
+                The software is open source and free, and you keep your own
+                data. The certification body still
                 audits you; we keep Clause 6.1 from becoming another binder.
               </p>
 
@@ -249,7 +250,7 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "How does 4ES Hub use AI for risk?",
       answer:
-        "ISO-trained AI helps identify candidate risks during implementation. You confirm them in the register and keep actions next to documents, training, and audits in one AI-native app from $399/month.",
+        "ISO-trained AI helps identify candidate risks during implementation. You confirm them in the register and keep actions next to documents, training, and audits in one open-source app. The software is free, and you keep your own data.",
     },
   ],
 });

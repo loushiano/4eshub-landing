@@ -5,7 +5,7 @@ const PRODUCT_PAGES = [
     path: "/",
     title: "4ES Hub",
     summary:
-      "AI-native QMS software to implement ISO 9001, 14001, and 45001 and stay audit-ready from $399/month.",
+      "Open-source, free QMS software to implement ISO 9001, 14001, and 45001. Customers keep their own data.",
   },
   {
     path: "/iso-9001",
@@ -115,9 +115,9 @@ export default defineEventHandler((event) => {
 
   return `# 4ES Hub
 
-> AI-native quality management software for ISO 9001, ISO 14001, and ISO 45001. 4ES Hub makes ISO implementation easier with ISO-trained AI, then keeps document control, competency-based training, risk management, and internal audits in one app from $399/month.
+> Open-source, free quality management software for ISO 9001, ISO 14001, and ISO 45001. 4ES Hub makes ISO implementation easier with ISO-trained AI, then keeps document control, competency-based training, risk management, and internal audits in one app. The software is free. Customers keep their own data.
 
-4ES Hub does not issue ISO certificates. Accredited certification bodies do. 4ES Hub is the system you implement and operate in.
+4ES Hub does not issue ISO certificates. Accredited certification bodies do. 4ES Hub is open source and free. Customers keep their own data.
 
 ## Problems we solve
 

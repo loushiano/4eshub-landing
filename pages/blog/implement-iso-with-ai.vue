@@ -76,9 +76,9 @@
                   Yes—as a first pass. <strong>AI ISO implementation</strong>
                   means software drafts procedures, context, risks, and actions
                   from how your business actually works. People still approve
-                  every controlled record. That is how 4ES Hub keeps ISO
-                  compliance cheap: full platform from $399/month instead of a
-                  $8,000–$35,000 first-year consulting project.
+                  every controlled record. 4ES Hub is open source and free, and
+                  you keep your own data, instead of a $8,000–$35,000 first-year
+                  consulting project.
                 </p>
               </section>
 
@@ -152,10 +152,10 @@
                 evidence cuts that labor.
               </p>
               <p>
-                4ES Hub full platform is $399/month (or $4,000/year) with AI
-                included up to 10 million tokens. That is the difference between
-                buying a project and buying a system you keep for every
-                surveillance audit in Calgary, Chicago, or a remote-first team.
+                4ES Hub is open source and free, and you keep your own data.
+                That is the difference between buying a project and keeping a
+                system for every surveillance audit in Calgary, Chicago, or a
+                remote-first team.
                 Compare the numbers in
                 <NuxtLink to="/blog/how-much-does-iso-9001-certification-cost" class="text-primary-600 hover:text-primary-700 font-medium">how much ISO 9001 certification costs</NuxtLink>
                 and
@@ -234,7 +234,7 @@
 const headline =
   "Implement ISO with AI: how to get certified without a $15k consultant";
 const description =
-  "Use AI to implement ISO 9001, 14001, or 45001. See what AI should draft, what people must still own, and how 4ES Hub keeps certification cheap from $399/month.";
+  "Use AI to implement ISO 9001, 14001, or 45001. See what AI should draft, what people must still own, and how 4ES Hub stays free and open source while you keep your own data.";
 
 const { faqItems } = useBlogArticleSeo({
   slug: "implement-iso-with-ai",
@@ -275,7 +275,7 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "How much cheaper is AI ISO software than a consultant?",
       answer:
-        "Small-business consultant packages often run $8,000–$35,000 in year one. 4ES Hub full platform is $399 per month with AI included, which is typically a fraction of that labor cost while leaving you with a live system after the certificate is issued.",
+        "Small-business consultant packages often run $8,000–$35,000 in year one. 4ES Hub is open source and free, and you keep your own data, so the software is not that labor bill. You still leave with a live system after the certificate is issued.",
     },
     {
       question: "Does 4ES Hub replace our ISO consultant?",

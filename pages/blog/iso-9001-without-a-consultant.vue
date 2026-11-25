@@ -74,9 +74,9 @@
                   <strong>No.</strong> The standard does not require one. DIY
                   ISO 9001 works if someone inside the company will own the
                   system, you can interpret the clauses, and you have a place to
-                  keep evidence. AI-powered QMS software (4ES Hub from
-                  $399/month) is the middle path: drafts and structure without a
-                  $15,000 writing engagement.
+                  keep evidence. 4ES Hub is open source and free, and you keep
+                  your own data. It is the middle path: drafts and structure
+                  without a $15,000 writing engagement.
                 </p>
               </section>
 

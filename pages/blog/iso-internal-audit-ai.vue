@@ -77,7 +77,8 @@
                   feed CAPA. ISO-trained AI helps you see which requirements
                   still lack evidence. 4ES Hub keeps document control,
                   competency training, and risks in the same app so Clause
-                  9.2 is sampling—not archaeology. Full platform $399/month.
+                  9.2 is sampling—not archaeology. The software is open source
+                  and free, and you keep your own data.
                 </p>
               </section>
 
@@ -135,7 +136,7 @@
               </p>
               <p>
                 That is the same AI-native QMS—not a separate “audit AI”
-                product. One app, $399/month.
+                product. One open-source app, free, and you keep your own data.
               </p>
 
               <h2 id="faq">Frequently asked questions</h2>

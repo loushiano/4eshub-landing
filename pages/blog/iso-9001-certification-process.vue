@@ -150,7 +150,8 @@
                 three-year cycle. The cheap mistake is celebrating the
                 certificate and returning to shared drives. Keep documents,
                 training, CAPA, and audits in one platform—4ES Hub is built as
-                that system of record from $399/month.
+                that system of record. The software is open source and free,
+                and you keep your own data.
               </p>
 
               <h2 id="faq">Frequently asked questions</h2>

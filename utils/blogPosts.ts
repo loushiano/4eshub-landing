@@ -22,7 +22,7 @@ export const blogPosts: BlogPost[] = [
     title:
       "AI-native QMS software: one app for ISO implementation, documents, training, risk, and audit",
     excerpt:
-      "Most eQMS tools store what you already wrote. An AI-native QMS helps you implement ISO and run document control, competency training, risk, and audits in one app—4ES Hub from $399/month.",
+      "Most eQMS tools store what you already wrote. An AI-native QMS helps you implement ISO and run document control, competency training, risk, and audits in one app. 4ES Hub is open source and free, and you keep your own data.",
     category: "eQMS & AI",
     readTime: "9 min read",
     published: "2026-08-30",
@@ -91,7 +91,7 @@ export const blogPosts: BlogPost[] = [
     slug: "implement-iso-with-ai",
     title: "Implement ISO with AI: how to get certified without a $15k consultant",
     excerpt:
-      "AI can draft your ISO 9001, 14001, or 45001 system in days instead of months. See what AI should (and should not) do, and how 4ES Hub keeps implementation cheap and audit-ready from $399/month.",
+      "AI can draft your ISO 9001, 14001, or 45001 system in days instead of months. See what AI should (and should not) do. 4ES Hub is open source and free, and you keep your own data.",
     category: "ISO & AI",
     readTime: "9 min read",
     published: "2026-08-19",

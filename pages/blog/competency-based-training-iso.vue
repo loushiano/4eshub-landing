@@ -78,7 +78,8 @@
                   requirements—not just attendance. When a procedure changes,
                   you know who must be retrained. 4ES Hub training tracking is
                   built this way, inside the same AI-native QMS as document
-                  control and audits, from $399/month.
+                  control and audits. The software is open source and free, and
+                  you keep your own data.
                 </p>
               </section>
 

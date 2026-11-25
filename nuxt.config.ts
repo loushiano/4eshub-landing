@@ -43,7 +43,7 @@ export default defineNuxtConfig({
         {
           name: "description",
           content:
-            "Use AI to implement ISO 9001, 14001, and 45001. Affordable eQMS software from $399/month to get certified and stay audit-ready.",
+            "Open-source, free software to implement ISO 9001, 14001, and 45001. You keep your own data, and you stay audit-ready.",
         },
         {
           name: "keywords",

@@ -79,7 +79,8 @@
                   retained as evidence. Document control software does that
                   with owners, approvals, version history, and retrieval—not
                   folders named “FINAL_v7_USE_THIS.” 4ES Hub is document
-                  control inside an AI-native QMS from $399/month.
+                  control inside an open-source QMS. The software is free, and
+                  you keep your own data.
                 </p>
               </section>
 
@@ -144,7 +145,8 @@
               <p>
                 That is the point of an AI-native QMS: document control is not
                 a separate “DMS” you integrate later. It is how implementation
-                becomes a living system. Full platform $399/month.
+                becomes a living system. The software is open source and free,
+                and you keep your own data.
               </p>
 
               <h2 id="faq">Frequently asked questions</h2>

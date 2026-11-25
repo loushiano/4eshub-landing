@@ -75,10 +75,10 @@
                   States, expect roughly <strong>$3,000–$8,000</strong> for the
                   accredited certification body (Stage 1 + Stage 2) and
                   <strong>$8,000–$35,000</strong> all-in in year one if you hire
-                  a consultant to write the QMS. Software-led implementation
-                  with 4ES Hub is <strong>$399/month</strong> for the full
-                  platform with AI—usually the cheapest way to stay compliant
-                  after the certificate is issued.
+                  a consultant to write the QMS. The 4ES Hub software is
+                  <strong>open source and free</strong>, and you keep your own
+                  data—usually the cheapest way to stay compliant after the
+                  certificate is issued.
                 </p>
               </section>
 
@@ -160,8 +160,9 @@
               </p>
               <p>
                 4ES Hub AI drafts documented information for review, then keeps
-                documents, training, CAPA, and management review linked. Full
-                platform is $399/month. That is the affordable ISO path for
+                documents, training, CAPA, and management review linked. The
+                software is open source and free, and you keep your own data.
+                That is the affordable ISO path for
                 SMEs from Vancouver to Miami—implementation software plus an
                 accredited body for the audit, not a $15,000 writing project.
                 Read
@@ -204,8 +205,8 @@
               <div class="bg-primary-50 border border-primary-100 rounded-2xl p-8 mt-10">
                 <h2 class="mt-0">Cut implementation cost, keep the certificate</h2>
                 <p>
-                  Try 4ES Hub free. Use AI to draft the QMS, then pay
-                  $399/month for the platform auditors can actually sample.
+                  Use 4ES Hub. It is open source and free, and you keep your
+                  own data. The platform auditors sample is yours.
                 </p>
                 <a
                   href="https://app.4eshub.com"
@@ -213,7 +214,7 @@
                   rel="noopener noreferrer"
                   class="inline-flex items-center bg-primary-600 hover:bg-primary-700 text-white font-semibold rounded-lg px-6 py-3 transition-all duration-200 mt-2"
                 >
-                  Try free — start now
+                  Use it free — start now
                   <i class="fa-solid fa-arrow-right ml-2"></i>
                 </a>
               </div>
@@ -228,7 +229,7 @@
 <script setup>
 const headline = "How much does ISO 9001 certification cost in 2026?";
 const description =
-  "ISO 9001 certification cost for a small business is typically $8,000–$35,000 in year one with a consultant. See audit vs implementation fees and the $399/month 4ES Hub AI alternative.";
+  "ISO 9001 certification cost for a small business is typically $8,000–$35,000 in year one with a consultant. See audit vs implementation fees. 4ES Hub is open source and free, and you keep your own data.";
 
 const { faqItems } = useBlogArticleSeo({
   slug: "how-much-does-iso-9001-certification-cost",
@@ -274,7 +275,7 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "How does 4ES Hub change ISO 9001 cost?",
       answer:
-        "4ES Hub full platform is $399 per month with AI included. It drafts and stores the QMS so you are not buying a consultant to write documents and not rebuilding folders before every surveillance audit.",
+        "4ES Hub is open source and free. You keep your own data. It drafts and stores the QMS so you are not buying a consultant to write documents and not rebuilding folders before every surveillance audit.",
     },
   ],
 });

@@ -223,9 +223,10 @@
               class="max-w-3xl mx-auto text-base md:text-lg text-[#6e6e73] leading-relaxed tracking-snug mb-10"
             >
               Lower the consultation bill. Follow straight implementation
-              instructions and use the document templates in the system. Stay
-              audit-ready all year, instead of spending months assembling a
-              file before the auditor arrives.
+              instructions and use the document templates in the system. The
+              software is open source and free, and you keep your own data.
+              Stay audit-ready all year, instead of spending months assembling
+              a file before the auditor arrives.
             </p>
 
             <ul
@@ -281,9 +282,17 @@
             </p>
 
             <div class="flex flex-wrap justify-center gap-4">
-              <a href="#contact-section" class="btn-primary">
-                Book a call
+              <a
+                href="https://app.4eshub.com"
+                class="btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Use it free
                 <i class="fa-solid fa-arrow-right ml-2"></i>
+              </a>
+              <a href="#contact-section" class="btn-secondary">
+                Book a call
               </a>
               <NuxtLink to="/partners" class="btn-secondary">
                 Meet experts and certifiers
@@ -374,6 +383,51 @@
               and maintain an ISO standard.
             </figcaption>
           </figure>
+        </div>
+      </section>
+
+      <section id="open-source" class="py-20 md:py-28 bg-gray-50">
+        <div class="container mx-auto px-6">
+          <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="section-label mb-4">Open source</span>
+            <h2
+              class="text-3xl md:text-4xl font-semibold tracking-tight text-[#1d1d1f] mb-4"
+            >
+              Open source, free, and your data stays yours
+            </h2>
+            <p class="text-lg text-[#6e6e73] tracking-snug">
+              4ES Hub does not charge a software fee. The code is open source.
+              The documents, evidence, and audit history you put in the system
+              stay with your organization.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            <article class="bg-white border border-gray-200 rounded-2xl p-6">
+              <h3 class="text-lg font-semibold text-[#1d1d1f] mb-2">
+                Open source
+              </h3>
+              <p class="text-sm text-[#6e6e73] leading-relaxed">
+                You can see how the system works. You are not locked into a
+                closed product to run ISO 9001, 14001, or 45001.
+              </p>
+            </article>
+            <article class="bg-white border border-gray-200 rounded-2xl p-6">
+              <h3 class="text-lg font-semibold text-[#1d1d1f] mb-2">Free</h3>
+              <p class="text-sm text-[#6e6e73] leading-relaxed">
+                There is no software subscription. The cost that remains is the
+                accredited audit, and any expert time you still want.
+              </p>
+            </article>
+            <article class="bg-white border border-gray-200 rounded-2xl p-6">
+              <h3 class="text-lg font-semibold text-[#1d1d1f] mb-2">
+                You keep your data
+              </h3>
+              <p class="text-sm text-[#6e6e73] leading-relaxed">
+                Your procedures, records, and audit history belong to you. 4ES
+                Hub does not take ownership of the management system you build.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -1009,7 +1063,7 @@
                       rows="4"
                       v-model="form.message"
                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-all"
-                      placeholder="Tell us the standard and where you stand. The 5 free consultation hours come when you use the software for ISO 9001 or 45001"
+                      placeholder="Tell us the standard and where you stand. The software is open source and free, and you keep your own data."
                       required
                     ></textarea>
                   </div>
@@ -1049,9 +1103,8 @@
                 class="h-10 mb-4 brightness-200"
               />
               <p class="text-sm leading-relaxed">
-                Implement ISO 9001, 14001, and 45001 with less consulting.
-                Straight instructions, document templates, and a system that
-                stays audit-ready.
+                Open source and free. Implement ISO 9001, 14001, and 45001
+                with less consulting. You keep your own data.
               </p>
             </div>
             <div>
@@ -1264,8 +1317,8 @@ const consultationOffers = [
     body: "Environmental management. Same software and path. Ask us about hours.",
   },
   {
-    title: "You stay the owner",
-    body: "We implement and maintain it with you. A certification body still decides the certificate.",
+    title: "You keep your data",
+    body: "The software is open source and free. Your documents, evidence, and audit history stay yours.",
   },
 ];
 
@@ -1509,18 +1562,18 @@ useSeoMeta({
   title:
     "4ES Hub | Implement ISO 9001, 14001, or 45001 with less consulting",
   description:
-    "Lower consultation cost with straight implementation instructions and document templates. Stay audit-ready in 4ES Hub. 5 free consultation hours when you use the software for ISO 9001 or ISO 45001.",
+    "Open-source, free software for ISO 9001, 14001, and 45001. You keep your own data. Stay audit-ready in 4ES Hub. 5 free consultation hours when you use the software for ISO 9001 or ISO 45001.",
   keywords:
-    "ISO 9001, ISO 14001, ISO 45001, ISO implementation, ISO document templates, ISO consultation, audit ready, 4ES Hub",
-  ogTitle: "4ES Hub | Implement ISO with less consulting",
+    "ISO 9001, ISO 14001, ISO 45001, open source QMS, free ISO software, ISO implementation, ISO document templates, 4ES Hub",
+  ogTitle: "4ES Hub | Open-source, free ISO software",
   ogDescription:
-    "Instructions, document templates, and a system that stays audit-ready. Book a call. 5 free consultation hours when you use the software for ISO 9001 or ISO 45001.",
+    "Open-source software for ISO 9001, 14001, and 45001. Free to use. You keep your own data. 5 free consultation hours when you use the software for ISO 9001 or ISO 45001.",
   ogUrl: homeUrl,
   ogImage: `${siteUrl}/4es-logo.png`,
   twitterCard: "summary_large_image",
-  twitterTitle: "4ES Hub | Implement ISO with less consulting",
+  twitterTitle: "4ES Hub | Open-source, free ISO software",
   twitterDescription:
-    "Straight implementation instructions, document templates, and a system that stays audit-ready. 5 free consultation hours when you use the software for ISO 9001 or ISO 45001.",
+    "Open-source software for ISO 9001, 14001, and 45001. Free to use. You keep your own data.",
   twitterImage: `${siteUrl}/4es-logo.png`,
 });
 
@@ -1554,7 +1607,15 @@ useHead({
         operatingSystem: "Web",
         url: homeUrl,
         description:
-          "4ES Hub is the management system for implementing ISO 9001, ISO 14001, and ISO 45001: instructions, document templates, and audit-ready records. 5 free consultation hours when you use the software for ISO 9001 or ISO 45001.",
+          "4ES Hub is open-source, free software for implementing ISO 9001, ISO 14001, and ISO 45001. Customers keep their own data.",
+        isAccessibleForFree: true,
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "USD",
+          description:
+            "Open source and free. Customers keep their own documents, evidence, and audit history.",
+        },
         featureList: [
           "Implementation instructions",
           "Document templates",
@@ -1575,7 +1636,7 @@ useHead({
         name: "4ES Hub",
         url: homeUrl,
         description:
-          "4ES Hub helps organizations in Canada and the United States implement and maintain ISO management systems with less consulting, and stay audit-ready.",
+          "4ES Hub is open-source, free software that helps organizations in Canada and the United States implement and maintain ISO management systems. Customers keep their own data.",
       }),
     },
     {
@@ -1584,6 +1645,22 @@ useHead({
         "@context": "https://schema.org",
         "@type": "FAQPage",
         mainEntity: [
+          {
+            "@type": "Question",
+            name: "Is 4ES Hub free?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. 4ES Hub is open source and free. There is no software subscription. An accredited certification body still charges for the audit that issues the certificate.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Who owns the data in 4ES Hub?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "The customer keeps their own data. Documents, evidence, and audit history stay with the organization that built the management system.",
+            },
+          },
           {
             "@type": "Question",
             name: "How do we start an ISO implementation with 4ES Hub?",
