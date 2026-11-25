@@ -84,16 +84,6 @@
               <div
                 class="bg-white rounded-lg shadow-xl border border-gray-100 py-2 min-w-[180px]"
               >
-                <NuxtLink
-                  to="/partners"
-                  class="block px-4 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600"
-                  >Partners</NuxtLink
-                >
-                <NuxtLink
-                  to="/iaf-consultancy"
-                  class="block px-4 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600"
-                  >IAF Consultancy</NuxtLink
-                >
                 <a
                   href="#contact-section"
                   class="block px-4 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600"
@@ -116,7 +106,7 @@
           >
             Book a call
           </a>
-  
+
           <!-- Mobile menu button -->
           <ClientOnly>
             <button
@@ -134,7 +124,8 @@
         class="md:hidden bg-white border-t border-gray-100 px-6 py-4"
       >
         <nav class="flex flex-col space-y-3">
-          <span class="text-xs font-semibold uppercase tracking-wide text-gray-400 pt-1"
+          <span
+            class="text-xs font-semibold uppercase tracking-wide text-gray-400 pt-1"
             >Solutions</span
           >
           <NuxtLink
@@ -152,26 +143,13 @@
             class="text-gray-700 hover:text-primary-600 py-2 pl-2"
             >ISO 45001 (Health &amp; Safety Management)</NuxtLink
           >
-          <NuxtLink
-            to="/blog"
-            class="text-gray-700 hover:text-primary-600 py-2"
+          <NuxtLink to="/blog" class="text-gray-700 hover:text-primary-600 py-2"
             >Blog</NuxtLink
           >
           <NuxtLink
             to="/courses"
             class="text-gray-700 hover:text-primary-600 py-2"
             >Courses</NuxtLink
-          >
-          <NuxtLink
-            to="/partners"
-            class="text-gray-700 hover:text-primary-600 py-2"
-            >Partners</NuxtLink
-          >
-          <NuxtLink
-            to="/iaf-consultancy"
-            class="text-gray-700 hover:text-primary-600 py-2"
-            @click="mobileMenuOpen = false"
-            >IAF Consultancy</NuxtLink
           >
           <a
             href="#contact-section"
@@ -191,7 +169,6 @@
             @click="mobileMenuOpen = false"
             >Book a call</a
           >
-    
         </nav>
       </div>
     </header>
@@ -222,16 +199,13 @@
             <p
               class="max-w-3xl mx-auto text-base md:text-lg text-[#6e6e73] leading-relaxed tracking-snug mb-10"
             >
-              Lower the consultation bill. Follow straight implementation
-              instructions and use the document templates in the system. The
-              software is open source and free, and you keep your own data.
-              Stay audit-ready all year, instead of spending months assembling
-              a file before the auditor arrives.
+              AI and the software do the drafting and record-keeping that used
+              to require a consultant. The software is open source and free,
+              and you keep your own data. Stay audit-ready all year, instead of
+              spending months assembling a file before the auditor arrives.
             </p>
 
-            <ul
-              class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left mb-10"
-            >
+            <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left mb-10">
               <li
                 v-for="value in valuePillars"
                 :key="value.title"
@@ -265,39 +239,15 @@
                     <p class="font-semibold text-[#1d1d1f] mb-1">
                       {{ step.title }}
                     </p>
-                    <p class="text-sm text-[#6e6e73] leading-relaxed tracking-snug">
+                    <p
+                      class="text-sm text-[#6e6e73] leading-relaxed tracking-snug"
+                    >
                       {{ step.body }}
                     </p>
                   </div>
                 </div>
               </li>
             </ol>
-
-            <p
-              class="max-w-3xl mx-auto text-sm md:text-base text-[#1d1d1f] leading-relaxed tracking-snug mb-8 rounded-xl bg-primary border border-primary px-5 py-4"
-            >
-              <span class="font-semibold">5 consultation hours, free</span>
-              when you use the software for ISO 9001 or ISO 45001. Use them to
-              see where you stand and to start the work with us.
-            </p>
-
-            <div class="flex flex-wrap justify-center gap-4">
-              <a
-                href="https://app.4eshub.com"
-                class="btn-primary"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Use it free
-                <i class="fa-solid fa-arrow-right ml-2"></i>
-              </a>
-              <a href="#contact-section" class="btn-secondary">
-                Book a call
-              </a>
-              <NuxtLink to="/partners" class="btn-secondary">
-                Meet experts and certifiers
-              </NuxtLink>
-            </div>
           </div>
 
           <figure class="max-w-6xl mx-auto">
@@ -441,10 +391,9 @@
               The work a consultant usually writes, already in the system
             </h2>
             <p class="text-lg text-[#6e6e73] tracking-snug">
-              Most of the cost in an ISO project is someone turning how you
-              work into documents, risks, and evidence. 4ES Hub holds that
-              work: the instructions, the templates, and the records an auditor
-              opens.
+              Most of the cost in an ISO project is someone turning how you work
+              into documents, risks, and evidence. 4ES Hub holds that work: the
+              instructions, the templates, and the records an auditor opens.
             </p>
           </div>
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
@@ -472,12 +421,10 @@
       <section id="modules-section" class="py-20 md:py-28">
         <div class="container mx-auto px-6">
           <div class="text-center max-w-3xl mx-auto mb-16">
-            <span
-              class="section-label mb-4"
+            <span class="section-label mb-4"> The software </span>
+            <h2
+              class="text-3xl md:text-4xl font-semibold tracking-tight text-[#1d1d1f] mb-4"
             >
-              The software
-            </span>
-            <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-[#1d1d1f] mb-4">
               Instructions, templates, and the records you are audited on
             </h2>
             <p class="text-lg text-[#6e6e73] tracking-snug">
@@ -510,7 +457,12 @@
                   :class="module.iconBg"
                 >
                   <i
-                    :class="['fa-solid', module.icon, module.iconColor, 'text-lg']"
+                    :class="[
+                      'fa-solid',
+                      module.icon,
+                      module.iconColor,
+                      'text-lg',
+                    ]"
                   ></i>
                 </div>
                 <span
@@ -525,7 +477,9 @@
                 </span>
                 <i
                   class="fa-solid fa-chevron-down text-gray-400 text-sm transition-transform duration-200"
-                  :class="{ 'rotate-180 text-primary-600': activeModuleId === module.id }"
+                  :class="{
+                    'rotate-180 text-primary-600': activeModuleId === module.id,
+                  }"
                 ></i>
               </button>
 
@@ -586,19 +540,17 @@
             class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center max-w-6xl mx-auto"
           >
             <div>
-              <span
-                class="section-label mb-4"
+              <span class="section-label mb-4"> How we start </span>
+              <h2
+                class="text-3xl md:text-4xl font-semibold tracking-tight text-[#1d1d1f] mb-6"
               >
-                How we start
-              </span>
-              <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-[#1d1d1f] mb-6">
-                A call, then we implement and maintain it with you
+                The software does the work a consultant used to sell
               </h2>
               <p class="text-lg text-[#6e6e73] tracking-snug mb-8">
-                We start by finding out where you stand. Then we implement the
-                standard in 4ES Hub and keep it current with you, so
-                consultation time goes to judgment and gaps, not to writing the
-                system from a blank page.
+                ISO projects used to buy months of consulting to turn how you
+                work into documents and evidence. AI in 4ES Hub drafts that
+                work, and the software keeps it. The need for a consultant is
+                smaller because the writing is no longer the project.
               </p>
               <ul class="space-y-4">
                 <li class="flex items-start gap-3">
@@ -608,8 +560,8 @@
                     <i class="fa-solid fa-check text-primary-600 text-xs"></i>
                   </div>
                   <span class="text-[#1d1d1f]">
-                    The call is to locate the gaps, not to scope a year of
-                    document writing
+                    You implement in the software. 4ES Hub does not run a
+                    consulting engagement
                   </span>
                 </li>
                 <li class="flex items-start gap-3">
@@ -630,7 +582,7 @@
                     <i class="fa-solid fa-check text-primary-600 text-xs"></i>
                   </div>
                   <span class="text-[#1d1d1f]">
-                    Maintenance stays with us, so the next surveillance audit
+                    Records stay in the software, so the next surveillance audit
                     is not a scramble
                   </span>
                 </li>
@@ -641,8 +593,7 @@
                     <i class="fa-solid fa-check text-primary-600 text-xs"></i>
                   </div>
                   <span class="text-[#1d1d1f]">
-                    5 consultation hours, free, when you use the software for
-                    ISO 9001 or ISO 45001
+                    Open source and free. You keep your own data
                   </span>
                 </li>
               </ul>
@@ -654,13 +605,13 @@
             <div class="relative">
               <div class="bg-primary-600 rounded-2xl p-8 text-white">
                 <p class="text-sm font-medium text-primary-100 mb-2">
-                  When you use the software
+                  What changed
                 </p>
-                <p class="text-3xl font-semibold mb-3">5 hours, free</p>
+                <p class="text-3xl font-semibold mb-3">Less consulting</p>
                 <p class="text-primary-50 leading-relaxed mb-6">
-                  ISO 9001 and ISO 45001 include 5 consultation hours at no
-                  charge when you use 4ES Hub. Use them on the first call and
-                  the first gaps we find.
+                  AI drafts the documented information. The software holds the
+                  records. Teams need fewer consultant hours because that
+                  writing is no longer a separate project.
                 </p>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div
@@ -684,17 +635,16 @@
       <section id="blog-section" class="py-20 md:py-28">
         <div class="container mx-auto px-6">
           <div class="text-center max-w-3xl mx-auto mb-16">
-            <span
-              class="section-label mb-4"
+            <span class="section-label mb-4"> Blog </span>
+            <h2
+              class="text-3xl md:text-4xl font-semibold tracking-tight text-[#1d1d1f] mb-4"
             >
-              Blog
-            </span>
-            <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-[#1d1d1f] mb-4">
               How teams get to certification with less writing
             </h2>
             <p class="text-lg text-[#6e6e73] tracking-snug">
-              Notes on implementing the standard in a live system, then using a
-              consultant to check the gaps before the external audit.
+              Notes on implementing the standard in the software. AI has
+              reduced the need for a consultant to write the system. An
+              accredited certification body still runs the audit.
             </p>
           </div>
           <div class="max-w-4xl mx-auto space-y-8">
@@ -729,10 +679,7 @@
             </article>
           </div>
           <div class="text-center mt-12">
-            <NuxtLink
-              to="/blog"
-              class="btn-primary"
-            >
+            <NuxtLink to="/blog" class="btn-primary">
               View all articles
               <i class="fa-solid fa-arrow-right ml-2"></i>
             </NuxtLink>
@@ -740,26 +687,28 @@
         </div>
       </section>
 
-      <!-- Certification Partners Section -->
-      <section id="partners-section" class="py-20 md:py-28 bg-gray-50">
+      <!-- After the system is in the software -->
+      <section id="audit-section" class="py-20 md:py-28 bg-gray-50">
         <div class="container mx-auto px-6">
           <div
             class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center max-w-6xl mx-auto"
           >
             <div>
-              <span
-                class="section-label mb-4"
-              >
+              <span class="section-label mb-4">
                 After the system is in place
               </span>
-              <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-[#1d1d1f] mb-6">
-                A consultant checks the gaps. A certification body audits.
+              <h2
+                class="text-3xl md:text-4xl font-semibold tracking-tight text-[#1d1d1f] mb-6"
+              >
+                AI and software have reduced the need for consultants. A
+                certification body still audits.
               </h2>
               <p class="text-lg text-[#6e6e73] tracking-snug mb-6">
-                Once the instructions, templates, and records are in 4ES Hub,
-                a consultant reviews what is still missing. They are not
-                starting a writing project. A certification body partner then
-                runs the external audit.
+                The documents, risks, and evidence live in 4ES Hub, so a
+                consultant is no longer hired to write the system. An
+                accredited certification body still runs the external audit and
+                decides the certificate. 4ES Hub does not consult and does not
+                issue certificates.
               </p>
               <ul class="space-y-4 mb-8">
                 <li class="flex items-start gap-3">
@@ -780,8 +729,8 @@
                     <i class="fa-solid fa-check text-primary-600 text-xs"></i>
                   </div>
                   <span class="text-gray-700"
-                    >A consultant reviews gaps instead of running a full writing
-                    project</span
+                    >AI and the software cover the writing a consultant used to
+                    do</span
                   >
                 </li>
                 <li class="flex items-start gap-3">
@@ -791,8 +740,8 @@
                     <i class="fa-solid fa-check text-primary-600 text-xs"></i>
                   </div>
                   <span class="text-gray-700"
-                    >A certification body partner runs the external audit and
-                    awards the certificate if you pass</span
+                    >An accredited certification body runs the external audit
+                    and awards the certificate if you pass</span
                   >
                 </li>
                 <li class="flex items-start gap-3">
@@ -807,23 +756,21 @@
                 </li>
               </ul>
               <div class="flex flex-wrap gap-4">
-                <a href="#contact-section" class="btn-primary">
-                  Book a call
+                <a
+                  href="https://app.4eshub.com"
+                  class="btn-primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Use it free
                   <i class="fa-solid fa-arrow-right ml-2"></i>
                 </a>
-                <NuxtLink
-                  to="/partners"
-                  class="btn-secondary"
-                >
-                  View partner directory
-                  <i class="fa-solid fa-users ml-2"></i>
-                </NuxtLink>
               </div>
               <p class="text-xs text-gray-500 mt-4">
                 <i class="fa-solid fa-info-circle mr-1"></i>
-                Note: 4ES Hub provides software and partner introductions but
-                does not guarantee certification. Certification decisions are
-                made independently by the certification body.
+                4ES Hub is software. It does not consult and does not issue
+                certificates. An accredited certification body makes that
+                decision.
               </p>
             </div>
             <div class="relative">
@@ -842,7 +789,7 @@
                     The path
                   </h3>
                   <p class="text-gray-600 text-sm">
-                    Call, implement, maintain, then sit the audit
+                    Software, then the audit
                   </p>
                 </div>
                 <div class="space-y-4">
@@ -894,9 +841,9 @@
               After you know where you stand, AI agents in 4ES Hub can draft
               from your answers, ask for missing evidence, and keep records
               moving. You still review and approve every controlled document.
-              The agents do not certify you, and they are not the reason to
-              buy the software. The reason is a cheaper implementation that
-              stays audit-ready.
+              The agents do not certify you, and they are not the reason to buy
+              the software. The reason is a cheaper implementation that stays
+              audit-ready.
             </p>
           </div>
         </div>
@@ -906,15 +853,21 @@
       <section class="py-20 md:py-28 bg-primary-600">
         <div class="container mx-auto px-6 text-center">
           <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
-            Book a call. We will tell you where you stand.
+            Use the software. AI has made a full consulting project the
+            exception.
           </h2>
           <p class="text-lg text-primary-100 mb-8 max-w-2xl mx-auto">
-            Then we implement and maintain ISO 9001, 14001, or 45001 with you.
-            When you use the software for ISO 9001 or ISO 45001, 5 consultation
-            hours are included.
+            Implement ISO 9001, 14001, or 45001 in 4ES Hub. The software is
+            open source and free, and you keep your own data. An accredited
+            certification body still issues the certificate.
           </p>
-          <a href="#contact-section" class="btn-primary !bg-white !text-primary-600 hover:!bg-gray-50">
-            Book a call
+          <a
+            href="https://app.4eshub.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary !bg-white !text-primary-600 hover:!bg-gray-50"
+          >
+            Use it free
             <i class="fa-solid fa-arrow-right ml-2"></i>
           </a>
         </div>
@@ -924,19 +877,17 @@
       <section id="contact-section" class="py-20 md:py-28 bg-white">
         <div class="container mx-auto px-6">
           <div class="text-center max-w-3xl mx-auto mb-16">
-            <span
-              class="section-label mb-4"
+            <span class="section-label mb-4"> Contact Us </span>
+            <h2
+              class="text-3xl md:text-4xl font-semibold tracking-tight text-[#1d1d1f] mb-4"
             >
-              Contact Us
-            </span>
-            <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-[#1d1d1f] mb-4">
-              Book a call
+              Questions about the software
             </h2>
             <p class="text-lg text-[#6e6e73] tracking-snug">
-              Tell us the standard and where you think you stand. We will use
-              the call to confirm the gaps, then implement and maintain the
-              system with you. When you use the software for ISO 9001 or ISO
-              45001, 5 consultation hours are included.
+              4ES Hub is open source and free. AI and the software have reduced
+              the need for a consultant to write the management system. You
+              keep your own data. An accredited certification body still issues
+              the certificate.
             </p>
           </div>
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
@@ -961,11 +912,11 @@
                   </div>
                   <div>
                     <h4 class="font-semibold text-gray-900 mb-1">
-                      Book a call
+                      Use the software
                     </h4>
                     <p class="text-gray-600">
-                      We figure out where you stand, then implement and
-                      maintain the standard with you
+                      Implement in 4ES Hub. The writing a consultant used to do
+                      starts in the software.
                     </p>
                   </div>
                 </div>
@@ -1103,8 +1054,8 @@
                 class="h-10 mb-4 brightness-200"
               />
               <p class="text-sm leading-relaxed">
-                Open source and free. Implement ISO 9001, 14001, and 45001
-                with less consulting. You keep your own data.
+                Open source and free. Implement ISO 9001, 14001, and 45001 with
+                less consulting. You keep your own data.
               </p>
             </div>
             <div>
@@ -1169,20 +1120,6 @@
             <div>
               <h4 class="text-white font-semibold mb-4">Company</h4>
               <ul class="space-y-3 text-sm">
-                <li>
-                  <NuxtLink
-                    to="/partners"
-                    class="hover:text-white transition-colors"
-                    >Partners</NuxtLink
-                  >
-                </li>
-                <li>
-                  <NuxtLink
-                    to="/iaf-consultancy"
-                    class="hover:text-white transition-colors"
-                    >IAF Consultancy</NuxtLink
-                  >
-                </li>
                 <li>
                   <a
                     href="#contact-section"
@@ -1257,23 +1194,23 @@ const currentStandard = computed(
 
 const startSteps = [
   {
-    title: "Get a call with us",
-    body: "We figure out where you stand against the standard, and what is already in place.",
+    title: "Open the software",
+    body: "The instructions and document templates are already in 4ES Hub.",
   },
   {
-    title: "Implement with us",
-    body: "Follow the instructions and fill the document templates in 4ES Hub, with us beside you.",
+    title: "Let AI draft",
+    body: "The drafting a consultant used to bill for starts from how your work actually runs.",
   },
   {
-    title: "Maintain it with us",
-    body: "Keep the records current so the next audit is not months of preparation.",
+    title: "Keep the records",
+    body: "Evidence stays in the system, so the next audit is not months of preparation.",
   },
 ];
 
 const valuePillars = [
   {
-    title: "Less consultation cost",
-    body: "You pay for judgment and gaps, not for someone to write the whole system from scratch.",
+    title: "Fewer consultants",
+    body: "AI and the software cover the writing a consultant used to bill for.",
   },
   {
     title: "Instructions and templates",
@@ -1289,7 +1226,7 @@ const valueDetails = [
   {
     title: "Spend less on consultants",
     icon: "fa-sack-dollar",
-    body: "A typical project bills heavily for drafting policies, registers, and evidence lists. Those start from templates in 4ES Hub. Consultant time is for reviewing what is specific to your operation.",
+    body: "A typical project used to bill heavily for drafting policies, registers, and evidence lists. Those start in 4ES Hub. The need for a consultant is smaller because the writing is already in the software.",
   },
   {
     title: "Know the next step",
@@ -1306,15 +1243,15 @@ const valueDetails = [
 const consultationOffers = [
   {
     title: "ISO 9001",
-    body: "Quality management. 5 consultation hours free when you use the software.",
+    body: "Quality management. AI drafts the system. You keep the records.",
   },
   {
     title: "ISO 45001",
-    body: "Health and safety. 5 consultation hours free when you use the software.",
+    body: "Health and safety. The same software, without a consulting retainer.",
   },
   {
     title: "ISO 14001",
-    body: "Environmental management. Same software and path. Ask us about hours.",
+    body: "Environmental management. Same path. The software holds the aspects and evidence.",
   },
   {
     title: "You keep your data",
@@ -1324,16 +1261,16 @@ const consultationOffers = [
 
 const pathSteps = [
   {
-    title: "Get a call",
-    body: "We figure out where you stand",
-  },
-  {
-    title: "Implement and maintain",
+    title: "Use the software",
     body: "Instructions, templates, and records in 4ES Hub",
   },
   {
-    title: "A consultant checks gaps",
-    body: "Review what is missing. Do not restart a writing project",
+    title: "AI drafts the system",
+    body: "The writing a consultant used to do",
+  },
+  {
+    title: "You keep it current",
+    body: "Evidence stays in one place between audits",
   },
   {
     title: "Certificate if you pass",
@@ -1453,7 +1390,7 @@ const platformModules = [
     iconBg: "bg-primary-100",
     iconColor: "text-primary-600",
     description:
-      "Internal audits use the same system as the documents and controls. Findings and evidence stay attached, so a consultant or certification body is not hunting folders.",
+      "Internal audits use the same system as the documents and controls. Findings and evidence stay attached, so the auditor is not hunting folders.",
     points: [
       "Audit programs with schedules, scopes, and assigned auditors",
       "Checklists linked to the requirements you already mapped",
@@ -1488,7 +1425,7 @@ const platformModules = [
       "Role-based competence requirements",
       "Sessions, rosters, and completion records",
       "Retraining when a controlled document changes",
-      "Authorization records a consultant or auditor can open",
+      "Authorization records an auditor can open",
     ],
     learnMore: {
       to: "/training-tracking",
@@ -1559,15 +1496,14 @@ const siteUrl = useRuntimeConfig().public.siteUrl.replace(/\/$/, "");
 const homeUrl = `${siteUrl}/`;
 
 useSeoMeta({
-  title:
-    "4ES Hub | Implement ISO 9001, 14001, or 45001 with less consulting",
+  title: "4ES Hub | Implement ISO 9001, 14001, or 45001 with less consulting",
   description:
-    "Open-source, free software for ISO 9001, 14001, and 45001. You keep your own data. Stay audit-ready in 4ES Hub. 5 free consultation hours when you use the software for ISO 9001 or ISO 45001.",
+    "Open-source, free software for ISO 9001, 14001, and 45001. AI and the software have reduced the need for a consultant. You keep your own data.",
   keywords:
     "ISO 9001, ISO 14001, ISO 45001, open source QMS, free ISO software, ISO implementation, ISO document templates, 4ES Hub",
   ogTitle: "4ES Hub | Open-source, free ISO software",
   ogDescription:
-    "Open-source software for ISO 9001, 14001, and 45001. Free to use. You keep your own data. 5 free consultation hours when you use the software for ISO 9001 or ISO 45001.",
+    "Open-source software for ISO 9001, 14001, and 45001. Free to use. You keep your own data. AI has reduced the need for a consultant to write the system.",
   ogUrl: homeUrl,
   ogImage: `${siteUrl}/4es-logo.png`,
   twitterCard: "summary_large_image",
@@ -1666,7 +1602,7 @@ useHead({
             name: "How do we start an ISO implementation with 4ES Hub?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Book a call. We figure out where you stand, then implement and maintain the standard with you using implementation instructions and document templates in 4ES Hub. When you use the software for ISO 9001 or ISO 45001, 5 consultation hours are included at no charge.",
+              text: "Open the software. AI drafts documented information from how the organization works, and the records stay in 4ES Hub. 4ES Hub does not provide consulting. An accredited certification body still issues the certificate.",
             },
           },
           {
@@ -1674,7 +1610,7 @@ useHead({
             name: "Do I still need a consultant or a certification body?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "You need less consulting because the instructions, templates, and records are already in the system. A consultant can review gaps. A certification body partner then runs the external audit and awards the certificate if you pass. 4ES Hub does not issue certificates.",
+              text: "The need for a consultant is smaller because AI and the software do the drafting and hold the records. An accredited certification body still runs the external audit and awards the certificate. 4ES Hub does not consult and does not issue certificates.",
             },
           },
         ],

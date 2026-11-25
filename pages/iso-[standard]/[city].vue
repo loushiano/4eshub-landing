@@ -172,20 +172,13 @@
             </div>
 
             <div class="local-section">
-              <h2>{{ content.partnerSectionHeading }} in {{ city.name }}</h2>
+              <h2>Implement ISO {{ standard }} in {{ city.name }}</h2>
               <p>
-                We work with vetted, accredited certification bodies and ISO
-                {{ standard }} consultants serving {{ city.name }} and
-                {{ city.region }}. After your readiness check, we introduce the
-                right partner—consultant for implementation, or certification
-                body for your audit. Browse our
-                <NuxtLink
-                  to="/partners"
-                  class="text-primary-600 hover:text-primary-700 font-semibold"
-                >
-                  partner directory
-                </NuxtLink>
-                for options in {{ city.name }}.
+                AI and 4ES Hub do the drafting and record-keeping that used to
+                require an ISO {{ standard }} consultant in {{ city.name }} and
+                {{ city.region }}. The need for that consulting is smaller. An
+                accredited certification body still runs the audit and issues
+                the certificate. 4ES Hub does not consult.
               </p>
             </div>
 

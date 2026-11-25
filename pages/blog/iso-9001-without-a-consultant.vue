@@ -128,10 +128,9 @@
               <h2 id="hybrid">The cheap alternative to a full consulting package</h2>
               <p>
                 Use software that drafts with AI and stores the live system.
-                Hire a consultant only for a gap workshop or a pre-assessment if
-                you are stuck—not for 40 days of typing. 4ES Hub is built for
-                that: implement ISO with AI, keep evidence audit-ready, introduce
-                a certification partner when you want one.
+                That is why a full consulting package is less necessary. 4ES
+                Hub does not consult. An accredited certification body still
+                issues the certificate.
               </p>
               <p>
                 Readiness first:

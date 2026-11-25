@@ -121,8 +121,9 @@
               <p>
                 <strong>4ES Hub handles the implementation</strong> of your
                 environmental management system so environmental controls stay
-                connected to everyday operations—and remain audit-ready. We can
-                also connect you with EMS consultants and certification partners.
+                connected to everyday operations—and remain audit-ready. AI
+                has reduced the need for an EMS consultant to write the system.
+                4ES Hub does not consult.
               </p>
 
               <h2 id="faq">Frequently asked questions</h2>

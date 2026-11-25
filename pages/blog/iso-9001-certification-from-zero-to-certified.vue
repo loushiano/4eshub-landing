@@ -49,9 +49,9 @@
               </h1>
               <p class="text-xl text-gray-600 leading-relaxed">
                 If your organization wants ISO 9001 certification but does not
-                know where to start, 4ES Hub can help you build the system,
-                connect with qualified certification and consulting partners, and
-                manage the whole journey in software.
+                know where to start, implement it in 4ES Hub. AI does the
+                drafting a consultant used to sell, and the records stay in
+                the software.
               </p>
             </div>
           </div>
@@ -78,7 +78,7 @@
                   </li>
                   <li>
                     <a href="#expert-network" class="text-primary-600 hover:text-primary-700">
-                      How our partner network helps
+                      Why a consultant is less necessary
                     </a>
                   </li>
                   <li>
@@ -112,13 +112,11 @@
                   Can 4ES Hub help my company get ISO 9001 certified?
                 </h2>
                 <p class="mb-0">
-                  Yes. 4ES Hub helps organizations pursue ISO 9001
-                  certification by connecting them with qualified ISO 9001
-                  consultants and certification body partners, then helping
-                  implement the quality management system in 4ES Hub. The result
-                  is a practical path from no formal QMS to audit-ready
-                  documents, training records, internal audits, corrective
-                  actions, management review, and certification support.
+                  4ES Hub is the software for that path. AI drafts the documented
+                  information a consultant used to write, and the records stay
+                  in one system: documents, training, internal audits,
+                  corrective actions, and management review. 4ES Hub does not
+                  consult and does not issue the certificate.
                 </p>
               </section>
 
@@ -127,11 +125,9 @@
                 certificate on the wall. It requires a functioning quality
                 management system (QMS), clear processes, documented evidence,
                 internal audits, management review, and a successful external
-                certification audit. 4ES Hub helps organizations start from
-                wherever they are today by connecting them with experienced ISO
-                9001 certification and consulting partners, while also helping
-                implement the QMS inside 4ES Hub so daily work becomes
-                audit-ready from the beginning.
+                certification audit. 4ES Hub is the software for that system.
+                AI has reduced the need for a consultant to write it. 4ES Hub
+                does not consult and does not issue the certificate.
               </p>
 
               <h2 id="where-to-start">
@@ -155,25 +151,20 @@
               </p>
 
               <h2 id="expert-network">
-                Get connected with ISO 9001 experts
+                A consultant is less necessary
               </h2>
               <p>
-                4ES Hub is partnered with ISO 9001 certification bodies and
-                consultants who understand what it takes to design, implement,
-                and certify a quality management system. If you are looking for
-                expert support, we can help get you in touch with the right
-                people for your scope, industry, timeline, and certification
-                goals.
+                ISO 9001 projects used to start by hiring a consultant to
+                design the system and a certification body to audit it. AI and
+                4ES Hub now do the drafting and hold the records. 4ES Hub is
+                not partnered with consultants and does not introduce them.
               </p>
-
               <p>
-                Consultants can help interpret the standard, perform a gap
-                assessment, define the implementation plan, prepare internal
-                teams, and guide readiness work before the certification audit.
-                Certification bodies can assess the finished management system
-                and issue certification when requirements are met. 4ES Hub sits
-                alongside that expertise as the operating platform where the QMS
-                is built and maintained.
+                An accredited certification body still audits the finished
+                system and issues the certificate. The team inside the company
+                still has to understand the clauses. The writing project that
+                used to be the consulting engagement is what the software
+                replaces.
               </p>
 
               <div
@@ -265,10 +256,10 @@
               </ul>
 
               <p>
-                The result is a joined-up process: consultants help shape the
-                QMS, certification partners provide the independent audit path,
-                and 4ES Hub gives your team the software foundation to operate
-                the system long after the certificate is issued.
+                The result is a smaller consulting project. AI and 4ES Hub
+                draft and hold the QMS. An accredited certification body
+                provides the independent audit. The team operates the system
+                after the certificate is issued.
               </p>
 
               <h2>Why this approach works better than templates alone</h2>
@@ -294,19 +285,17 @@
 
               <h3>Can 4ES Hub certify my company directly?</h3>
               <p>
-                4ES Hub provides the software platform and can connect you with
-                ISO 9001 certification and consulting partners. Certification is
-                performed by an appropriate certification body after they audit
-                your management system.
+                4ES Hub is the software. It does not issue certificates and
+                does not provide consulting. An accredited certification body
+                audits the system. AI has reduced the need for a consultant to
+                write it.
               </p>
 
               <h3>Do we need a consultant to implement ISO 9001?</h3>
               <p>
-                Some teams can implement ISO 9001 internally, while others move
-                faster with consultant support. If you are starting from zero,
-                changing industries, or working toward a customer deadline,
-                experienced guidance can reduce confusion and help the system
-                match the standard without unnecessary complexity.
+                The need for a consultant is smaller when AI drafts the system
+                and the team can explain it. 4ES Hub does not provide that
+                consulting. An accredited certification body still audits.
               </p>
 
               <h3>How does software help before certification?</h3>
@@ -322,9 +311,8 @@
                 <h2 class="mt-0">Ready to build your ISO 9001 QMS?</h2>
                 <p>
                   Whether you are starting from scratch or preparing for
-                  certification, 4ES Hub can help connect you with experts and
-                  implement the system in software so your path from zero to
-                  certification is clear.
+                  certification, implement the system in 4ES Hub. AI does the
+                  drafting a consultant used to sell.
                 </p>
                 <NuxtLink
                   to="/#contact-section"
@@ -351,19 +339,19 @@ const headline =
 const title =
   "ISO 9001 Certification Help: From Zero to Certified with 4ES Hub";
 const description =
-  "Need ISO 9001 certification help? 4ES Hub connects you with ISO 9001 consultants and certification body partners while helping implement your QMS in software.";
+  "Need ISO 9001 certification help? AI and 4ES Hub have reduced the need for a consultant to write the QMS. An accredited certification body still issues the certificate.";
 const keywords =
   "ISO 9001 certification help, ISO 9001 consultant, ISO 9001 certification body, QMS implementation, quality management system software, ISO 9001 software, 4ES Hub";
 const faqItems = [
   {
     question: "Can 4ES Hub help my company get ISO 9001 certified?",
     answer:
-      "Yes. 4ES Hub helps organizations pursue ISO 9001 certification by connecting them with qualified ISO 9001 consultants and certification body partners, then helping implement the quality management system in 4ES Hub.",
+      "4ES Hub is the software. It does not consult and does not certify. AI drafts the documented information a consultant used to write. An accredited certification body audits and issues the certificate.",
   },
   {
     question: "Can 4ES Hub certify my company directly?",
     answer:
-      "4ES Hub provides the software platform and can connect you with ISO 9001 certification and consulting partners. Certification is performed by an appropriate certification body after they audit your management system.",
+      "4ES Hub provides the software platform. It does not issue certificates and does not consult. An accredited certification body audits the management system.",
   },
   {
     question: "Do we need a consultant to implement ISO 9001?",

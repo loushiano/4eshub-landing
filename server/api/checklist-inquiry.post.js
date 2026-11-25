@@ -1,4 +1,4 @@
-import sgMail from "@sendgrid/mail";
+import { sendEmail } from "../utils/sendEmail";
 
 function formatSeeking(value) {
   if (value === "yes") return "Looking to get ISO certified";
@@ -63,17 +63,14 @@ export default defineEventHandler(async (event) => {
       throw new Error("Missing required fields");
     }
 
-    sgMail.setApiKey(process.env.SENDGRID_API_KEY);
-
     const standardLabel = standard ? `ISO ${standard}` : "Not applicable";
     const scoreLabel =
       typeof yesCount === "number" && typeof questionCount === "number"
         ? `${yesCount} of ${questionCount} yes`
         : "Not provided";
 
-    const msg = {
-      to: process.env.TO_EMAIL,
-      from: process.env.FROM_EMAIL,
+    await sendEmail({
+      replyTo: email,
       subject: `ISO readiness inquiry — ${formatIntent(intent)}`,
       text: `
         Email: ${email}
@@ -96,9 +93,7 @@ export default defineEventHandler(async (event) => {
         <p><strong>Intent:</strong> ${formatIntent(intent)}</p>
         <p><strong>Source:</strong> ${source || "Not provided"}</p>
       `,
-    };
-
-    await sgMail.send(msg);
+    });
 
     return {
       status: 200,

@@ -137,8 +137,8 @@
               </p>
               <p>
                 AI also cannot issue a certificate. Only an accredited
-                certification body can. 4ES Hub implements the system and can
-                introduce partners for the audit; it is not a registrar. If you
+                certification body can. 4ES Hub is the software. It does not
+                consult and does not introduce certification bodies. If you
                 are choosing a body, start with
                 <NuxtLink to="/blog/iso-9001-certification-companies" class="text-primary-600 hover:text-primary-700 font-medium">ISO 9001 certification companies</NuxtLink>.
               </p>
@@ -280,7 +280,7 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "Does 4ES Hub replace our ISO consultant?",
       answer:
-        "For many SMEs, yes for implementation writing and system operation. You may still want a consultant for a complex multi-site scope or a certification body introduction. 4ES Hub can connect you with partners when you need them.",
+        "For many teams, the software replaces the writing a consultant used to do. 4ES Hub does not consult. An accredited certification body still issues the certificate.",
     },
   ],
 });

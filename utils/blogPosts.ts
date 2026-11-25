@@ -173,7 +173,7 @@ export const blogPosts: BlogPost[] = [
     slug: "iso-9001-certification-companies",
     title: "ISO 9001 certification companies: how to choose a certification body",
     excerpt:
-      "Looking for ISO 9001 certification companies? Learn how certification bodies differ from consultants, then leave your email so 4ES Hub can introduce you to our partner SMG.",
+      "Looking for ISO 9001 certification companies? A certification body audits the system. AI and software have reduced the need for a consultant to write it.",
     category: "ISO 9001 Certification",
     readTime: "8 min read",
     published: "2026-08-12",
@@ -320,7 +320,7 @@ export const blogPosts: BlogPost[] = [
     title:
       "ISO 9001 certification help: consultants, certification bodies, QMS implementation, and software",
     excerpt:
-      "A practical guide for people searching ISO 9001 certification help, ISO 9001 consultant, certification body, QMS implementation, or ISO 9001 software—and how 4ES Hub brings expert support and QMS workflows together.",
+      "A practical guide for people searching ISO 9001 certification help. AI and software have reduced the need for a consultant to write the system. An accredited certification body still issues the certificate.",
     category: "ISO 9001 Help",
     readTime: "7 min read",
     published: "2026-06-17",
@@ -330,7 +330,7 @@ export const blogPosts: BlogPost[] = [
     title:
       "From zero to ISO 9001 certification: expert guidance, a working QMS, and 4ES Hub in one path",
     excerpt:
-      "Starting ISO 9001 from scratch can feel overwhelming. Learn how 4ES Hub helps connect organizations with certification and consulting partners while implementing the QMS directly in software, from gap assessment to audit-ready evidence.",
+      "Starting ISO 9001 from scratch can feel overwhelming. AI and 4ES Hub do the drafting a consultant used to sell. An accredited certification body still issues the certificate.",
     category: "ISO 9001 Certification",
     readTime: "8 min read",
     published: "2026-06-17",

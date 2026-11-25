@@ -512,7 +512,7 @@ const faqItems = [
   {
     question: "Do I need a consultant to implement ISO 9001?",
     answer:
-      "Not always. Many teams implement with software and internal ownership. If you need expert help, 4ES Hub can connect you with consultants while you still run the day-to-day QMS in the platform.",
+      "Not always. Many teams implement with software and internal ownership. AI has reduced the need for a consultant to write the system. 4ES Hub does not consult. An accredited certification body still issues the certificate.",
   },
   {
     question: "How does 4ES Hub make ISO 9001 easier?",

@@ -113,10 +113,10 @@
                 <NuxtLink to="/blog/ai-risk-management-iso" class="text-primary-600 hover:text-primary-700 font-medium">AI-assisted identification</NuxtLink>.
               </p>
               <p>
-                That list is the product. If you still need a certification
-                body, we introduce partners when you are audit-ready. If you
-                still need a consultant for a messy multi-site scope, that
-                is optional—not the default $15,000 path.
+                That list is the product. An accredited certification body
+                still issues the certificate. AI and the software have reduced
+                the need for a consultant to write the system. 4ES Hub does
+                not consult.
               </p>
 
               <h2 id="native">AI-native is not “we added a chatbot”</h2>
@@ -252,7 +252,7 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "Can one app really replace consultant + DMS + LMS + risk tool?",
       answer:
-        "For most SMEs, yes for the implementation and system-of-record job. You still need an accredited certification body for the certificate. Complex multi-site programs can add a consultant; they should not need four disconnected products.",
+        "For most teams, yes for the implementation and system-of-record job. You still need an accredited certification body for the certificate. AI has reduced the need for a consultant to write the system.",
     },
     {
       question: "How much does 4ES Hub cost?",

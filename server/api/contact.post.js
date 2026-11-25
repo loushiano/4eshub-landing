@@ -1,22 +1,16 @@
-import sgMail from "@sendgrid/mail";
+import { sendEmail } from "../utils/sendEmail";
 
 export default defineEventHandler(async (event) => {
   try {
     const body = await readBody(event);
     const { name, email, company, message, source } = body;
 
-    // Validate required fields
     if (!name || !email || !message) {
       throw new Error("Missing required fields");
     }
 
-    // Set SendGrid API key
-    sgMail.setApiKey(process.env.SENDGRID_API_KEY);
-
-    // Create email message
-    const msg = {
-      to: process.env.TO_EMAIL,
-      from: process.env.FROM_EMAIL,
+    await sendEmail({
+      replyTo: email,
       subject: `New Contact Form Submission from ${name}`,
       text: `
         Name: ${name}
@@ -33,10 +27,7 @@ export default defineEventHandler(async (event) => {
         <p><strong>Message:</strong></p>
         <p>${message}</p>
       `,
-    };
-
-    // Send email using SendGrid
-    await sgMail.send(msg);
+    });
 
     return {
       status: 200,

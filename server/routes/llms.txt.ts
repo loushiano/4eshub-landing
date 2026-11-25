@@ -38,17 +38,6 @@ const PRODUCT_PAGES = [
     summary:
       "Track employee training by competency and competency level for ISO 7.2.",
   },
-  {
-    path: "/partners",
-    title: "Certification partners",
-    summary: "Connect with accredited certification bodies and consultants.",
-  },
-  {
-    path: "/iaf-consultancy",
-    title: "IAF Consultancy",
-    summary:
-      "Third-party ISO audits in North America. Site: https://iafconsultancy.com. An accredited body issues the certificate.",
-  },
 ];
 
 const PROBLEM_GUIDES = [

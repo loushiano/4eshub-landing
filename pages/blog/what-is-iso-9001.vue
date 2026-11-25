@@ -162,8 +162,8 @@
                 <strong>4ES Hub handles the implementation</strong> of your
                 quality management system in software—so processes, owners,
                 evidence, and improvement workflows stay audit-ready as daily
-                work happens. We can also connect you with qualified consulting
-                and certification partners.
+                work happens. AI has reduced the need for a consultant to
+                write the system. 4ES Hub does not consult.
               </p>
 
               <h2 id="faq">Frequently asked questions</h2>
@@ -277,7 +277,7 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "How does 4ES Hub help with ISO 9001?",
       answer:
-        "4ES Hub handles QMS implementation in software—documents, training, nonconformities, audits, risks, and management review—so evidence stays audit-ready. 4ES Hub can also connect you with consulting and certification partners.",
+        "4ES Hub is the software for documents, training, nonconformities, audits, risks, and management review. AI has reduced the need for a consultant to write the system. 4ES Hub does not consult and does not issue the certificate.",
     },
   ],
 });

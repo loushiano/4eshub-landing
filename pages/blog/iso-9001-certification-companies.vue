@@ -56,9 +56,10 @@
               </h1>
               <p class="text-xl text-gray-600 leading-relaxed">
                 Searching for ISO 9001 certification companies usually means you
-                need an accredited certification body—not a consultant and not
-                software. Here is how the roles differ, what to check, and how
-                4ES Hub connects you with our partner SMG.
+                need an accredited certification body. A consultant used to
+                write the system. AI and QMS software have made that consulting
+                project smaller. 4ES Hub is the software. It does not consult
+                and it does not issue the certificate.
               </p>
             </div>
           </div>
@@ -82,11 +83,10 @@
                 <p class="mb-0">
                   <strong>ISO 9001 certification companies</strong> are
                   independent certification bodies that audit your QMS and
-                  issue the certificate. 4ES Hub implements the system in
-                  software. Our certification-body partner
-                  <strong>SMG (Sustainable Management Group)</strong> is who
-                  we introduce you to when you are ready for the audit. Leave
-                  your email below and we will make the introduction.
+                  issue the certificate. 4ES Hub is the software where the
+                  system is implemented. AI has reduced the need for a
+                  consultant to write it. 4ES Hub does not introduce
+                  certification bodies and does not issue the certificate.
                 </p>
               </section>
 
@@ -113,12 +113,7 @@
                   </li>
                   <li>
                     <a href="#smg" class="text-primary-600 hover:text-primary-700"
-                      >Our partner SMG</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#connect" class="text-primary-600 hover:text-primary-700"
-                      >Get introduced to SMG</a
+                      >An example: SMG</a
                     >
                   </li>
                   <li>
@@ -146,10 +141,11 @@
                 people who designed it.
               </p>
               <p>
-                That is why 4ES Hub and SMG are different partners. 4ES Hub is
-                the eQMS where you implement documents, audits, training,
-                risks, and corrective actions. SMG is the certification body
-                we work with when you need the independent assessment.
+                4ES Hub and a certification body do different jobs. 4ES Hub is
+                the software where you implement documents, audits, training,
+                risks, and corrective actions. A certification body, such as
+                SMG, is independent and runs the audit. 4ES Hub does not
+                consult and does not make that introduction.
               </p>
 
               <h2 id="vs-consultant">
@@ -208,7 +204,7 @@
                 certification works.
               </p>
 
-              <h2 id="smg">Our partner: SMG</h2>
+              <h2 id="smg">An example of a certification body: SMG</h2>
               <div
                 class="border border-gray-200 rounded-2xl p-6 md:p-8 mb-8 not-prose"
               >
@@ -226,7 +222,7 @@
                   </div>
                   <div>
                     <p class="text-sm font-semibold text-primary-700 mb-1">
-                      Certification body partner
+                      Certification body
                     </p>
                     <h3 class="text-xl font-bold text-gray-900 mt-0 mb-2">
                       SMG — Sustainable Management Group
@@ -242,14 +238,7 @@
                 </div>
                 <p class="text-gray-600 mb-0">
                   SMG works in English, Arabic, and French, with coverage in
-                  North America and the Middle East.
-                  <NuxtLink
-                    to="/partners"
-                    class="text-primary-600 hover:text-primary-700 font-semibold"
-                  >
-                    See SMG on our partners page
-                  </NuxtLink>
-                  or visit
+                  North America and the Middle East. Their site is
                   <a
                     href="http://www.smg-aw.com"
                     target="_blank"
@@ -259,77 +248,12 @@
                 </p>
               </div>
               <p>
-                4ES Hub does not issue ISO certificates. When you are ready
-                for an independent audit, we introduce you to SMG so you can
-                talk about scope, timing, and next steps—while your QMS stays
-                in 4ES Hub, audit-ready.
+                4ES Hub does not issue ISO certificates and does not introduce
+                certification bodies. AI and the software have reduced the
+                need for a consultant to write the QMS. An accredited
+                certification body, of which SMG is one example, still runs
+                the audit.
               </p>
-
-              <h2 id="connect">Get introduced to SMG</h2>
-              <p>
-                Leave your email. We will connect you with SMG for ISO 9001
-                certification. No sales deck required—just a way for their
-                team (and ours) to reach you.
-              </p>
-
-              <form
-                class="bg-primary-50 border border-primary-100 rounded-2xl p-8 mb-10"
-                @submit.prevent="handleSubmit"
-              >
-                <p class="text-sm font-semibold text-primary-800 mb-1">
-                  Connect me with SMG
-                </p>
-                <h3 class="mt-0 text-2xl text-gray-900">
-                  Request an introduction to our ISO 9001 certification partner
-                </h3>
-                <p class="text-gray-600 mb-6">
-                  We will use this email only to get you in touch with SMG
-                  about ISO 9001 certification.
-                </p>
-                <label
-                  for="smg-intro-email"
-                  class="block text-sm font-medium text-gray-700 mb-2"
-                >
-                  Email address
-                </label>
-                <div class="flex flex-col sm:flex-row gap-3">
-                  <input
-                    id="smg-intro-email"
-                    v-model="email"
-                    type="email"
-                    required
-                    autocomplete="email"
-                    placeholder="you@company.com"
-                    class="flex-1 px-4 py-3 border border-gray-300 rounded-lg bg-white focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-all"
-                    :disabled="isSubmitting || status.success"
-                  />
-                  <button
-                    type="submit"
-                    class="inline-flex items-center justify-center bg-primary-600 hover:bg-primary-700 disabled:opacity-60 text-white font-semibold rounded-lg px-6 py-3 transition-all duration-200 whitespace-nowrap"
-                    :disabled="isSubmitting || status.success"
-                  >
-                    {{
-                      isSubmitting
-                        ? "Sending..."
-                        : status.success
-                          ? "Sent"
-                          : "Connect me with SMG"
-                    }}
-                  </button>
-                </div>
-                <p
-                  v-if="status.message"
-                  class="mt-4 mb-0 rounded-lg p-3 text-sm"
-                  :class="
-                    status.success
-                      ? 'text-primary-800 bg-white'
-                      : 'text-red-700 bg-red-50'
-                  "
-                  role="status"
-                >
-                  {{ status.message }}
-                </p>
-              </form>
 
               <h2 id="faq">Frequently asked questions</h2>
               <div class="space-y-8">
@@ -362,41 +286,26 @@
                       What is ISO 9001?
                     </NuxtLink>
                   </li>
-                  <li>
-                    <NuxtLink
-                      to="/partners"
-                      class="text-primary-600 hover:text-primary-700 font-medium"
-                    >
-                      4ES Hub certification partners
-                    </NuxtLink>
-                  </li>
                 </ul>
               </aside>
 
               <div class="bg-primary-50 border border-primary-100 rounded-2xl p-8 mt-10">
-                <h2 class="mt-0">Implement the QMS. Let SMG certify it.</h2>
+                <h2 class="mt-0">Implement the QMS in software.</h2>
                 <p>
                   Run ISO 9001 in 4ES Hub so the audit is a retrieval of
-                  evidence—not a scramble. When you are ready, we introduce you
-                  to SMG.
+                  evidence. AI has reduced the need for a consultant to write
+                  the system. An accredited certification body still issues
+                  the certificate.
                 </p>
-                <div class="flex flex-wrap gap-3 mt-2">
-                  <a
-                    href="#connect"
-                    class="inline-flex items-center bg-primary-600 hover:bg-primary-700 text-white font-semibold rounded-lg px-6 py-3 transition-all duration-200"
-                  >
-                    Get introduced to SMG
-                    <i class="fa-solid fa-arrow-right ml-2"></i>
-                  </a>
-                  <a
-                    href="https://app.4eshub.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-flex items-center bg-white border border-primary-200 hover:border-primary-400 text-primary-700 font-semibold rounded-lg px-6 py-3 transition-all duration-200"
-                  >
-                    Try 4ES Hub free
-                  </a>
-                </div>
+                <a
+                  href="https://app.4eshub.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center bg-primary-600 hover:bg-primary-700 text-white font-semibold rounded-lg px-6 py-3 transition-all duration-200"
+                >
+                  Use the software
+                  <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
               </div>
             </div>
           </div>
@@ -410,57 +319,12 @@
 const headline =
   "ISO 9001 certification companies: how to choose a certification body";
 const description =
-  "Looking for ISO 9001 certification companies? Learn how certification bodies differ from consultants, how to choose one, and leave your email so 4ES Hub can introduce you to our partner SMG.";
-
-const email = ref("");
-const isSubmitting = ref(false);
-const status = ref({ success: false, message: "" });
-
-async function handleSubmit() {
-  if (!email.value) return;
-
-  try {
-    isSubmitting.value = true;
-    status.value = { success: false, message: "" };
-
-    const response = await $fetch("/api/certification-inquiry", {
-      method: "POST",
-      body: {
-        email: email.value,
-        standard: "9001",
-        intent: "certification_body",
-        partner: "SMG",
-        source: "blog/iso-9001-certification-companies",
-      },
-    });
-
-    if (response.status === 200) {
-      status.value = {
-        success: true,
-        message:
-          "Thank you. We will introduce you to SMG and follow up at this email shortly.",
-      };
-      email.value = "";
-    } else {
-      throw new Error(response.message || "Something went wrong");
-    }
-  } catch (error) {
-    status.value = {
-      success: false,
-      message:
-        error instanceof Error
-          ? error.message
-          : "Failed to submit. Please try again.",
-    };
-  } finally {
-    isSubmitting.value = false;
-  }
-}
+  "Looking for ISO 9001 certification companies? A certification body audits the system. AI and software have reduced the need for a consultant to write it. 4ES Hub does not consult and does not issue the certificate.";
 
 const { faqItems } = useBlogArticleSeo({
   slug: "iso-9001-certification-companies",
   headline,
-  title: "ISO 9001 Certification Companies | Get Connected With SMG",
+  title: "ISO 9001 Certification Companies",
   description,
   keywords: [
     "ISO 9001 certification companies",
@@ -500,17 +364,17 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "Who is SMG?",
       answer:
-        "SMG (Sustainable Management Group) is 4ES Hub’s certification-body partner. They provide independent assessment services for ISO 9001, ISO 14001, ISO 45001, and many other management system standards.",
+        "SMG (Sustainable Management Group) is an example of an independent certification body. They assess management systems such as ISO 9001, ISO 14001, and ISO 45001. 4ES Hub is not SMG and does not introduce clients to them.",
     },
     {
-      question: "How do I get in touch with SMG through 4ES Hub?",
+      question: "Does 4ES Hub introduce certification bodies?",
       answer:
-        "Leave your email on this page. 4ES Hub will introduce you to SMG so you can discuss ISO 9001 certification scope, timing, and next steps.",
+        "No. 4ES Hub is software. You choose an accredited certification body yourself. AI and the software have reduced the need for a consultant to write the system.",
     },
     {
       question: "Does 4ES Hub issue ISO 9001 certificates?",
       answer:
-        "No. 4ES Hub is the eQMS software where you implement and run the QMS. SMG is the independent certification body that audits and issues the certificate.",
+        "No. 4ES Hub is the software where the QMS is implemented. An accredited certification body audits and issues the certificate. 4ES Hub does not consult.",
     },
   ],
 });

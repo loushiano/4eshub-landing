@@ -1,4 +1,4 @@
-import sgMail from "@sendgrid/mail";
+import { sendEmail } from "../utils/sendEmail";
 
 export default defineEventHandler(async (event) => {
   try {
@@ -13,8 +13,6 @@ export default defineEventHandler(async (event) => {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailValue)) {
       throw new Error("Please enter a valid email address");
     }
-
-    sgMail.setApiKey(process.env.SENDGRID_API_KEY);
 
     const location = city ? `${city}` : "Not specified";
     const pageSource = source || "Not provided";
@@ -32,9 +30,8 @@ export default defineEventHandler(async (event) => {
     const partnerSuffix =
       partnerName !== "Not specified" ? ` — ${partnerName}` : "";
 
-    const msg = {
-      to: process.env.TO_EMAIL,
-      from: process.env.FROM_EMAIL,
+    await sendEmail({
+      replyTo: emailValue,
       subject: `${intentLabel} inquiry — ISO ${standard}${partnerSuffix}`,
       text: `
         Email: ${emailValue}
@@ -53,9 +50,7 @@ export default defineEventHandler(async (event) => {
         <p><strong>City:</strong> ${location}</p>
         <p><strong>Source page:</strong> ${pageSource}</p>
       `,
-    };
-
-    await sgMail.send(msg);
+    });
 
     return {
       status: 200,

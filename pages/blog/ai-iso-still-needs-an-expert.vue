@@ -303,13 +303,12 @@
                 twenty hours instead of twenty weeks.
               </p>
               <p>
-                When you still want a second pair of eyes or a certification
-                body, 4ES Hub can introduce partners. We implement the system.
-                We do not issue the certificate. The software is open source
-                and free, and you keep your own data.
-                with AI included, which is the economics of “AI for the
-                draft, expert for the judgment” instead of paying both as
-                billable writing. Compare the numbers in
+                When the team wants a second reading, that person is inside
+                the company. 4ES Hub does not consult and does not introduce
+                consultants. We do not issue the certificate. The software is
+                open source and free, and you keep your own data. AI does the
+                draft. The need for a consultant to write the system is
+                smaller. Compare the numbers in
                 <NuxtLink
                   to="/blog/how-much-does-iso-9001-certification-cost"
                   class="text-primary-600 hover:text-primary-700 font-medium"
@@ -364,10 +363,10 @@
                   </li>
                   <li>
                     <NuxtLink
-                      to="/partners"
+                      to="/blog/implement-iso-with-ai"
                       class="text-primary-600 hover:text-primary-700 font-medium"
                     >
-                      Certification and consulting partners
+                      Implement ISO with AI
                     </NuxtLink>
                   </li>
                 </ul>
@@ -454,7 +453,7 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "When should we still hire an expert?",
       answer:
-        "Hire or retain an expert when the scope is multi-site or highly regulated, when nobody in-house can interpret the standard, or when you want an independent internal audit before Stage 2. 4ES Hub can introduce consulting and certification partners for that review.",
+        "The need for a consultant is smaller when AI drafts the system and the team can explain it. Hire outside help only when nobody in the company can apply the clauses. 4ES Hub does not provide that consulting and does not introduce consultants.",
     },
   ],
 });

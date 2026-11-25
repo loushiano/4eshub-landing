@@ -157,9 +157,8 @@
                 You may benefit from an ISO 9001 consultant if you are starting
                 from scratch, working toward a customer deadline, expanding into
                 a regulated supply chain, or unsure how to translate ISO 9001
-                clauses into everyday business processes. 4ES Hub can help get
-                you in touch with experienced consultants and then support the
-                implementation work inside the platform.
+                clauses into everyday business processes. 4ES Hub is the
+                software. AI does the drafting a consultant used to sell.
               </p>
 
               <h2 id="certification-body">
@@ -175,12 +174,11 @@
               </p>
 
               <p>
-                Consultants can help you prepare, but certification comes from a
-                certification body after a successful audit. That distinction
-                matters. 4ES Hub provides the QMS software foundation and can
-                connect you with certification and consulting partners, while the
-                certification decision remains with the appropriate certification
-                body.
+                Consultants used to prepare the system. AI and QMS software
+                have reduced that need. Certification still comes from a
+                certification body after a successful audit. 4ES Hub is the
+                software. It does not consult and does not issue the
+                certificate.
               </p>
 
               <div
@@ -276,11 +274,12 @@
                 9001 software, and quality management system software.
               </p>
 
-              <h3>Can 4ES Hub connect me with ISO 9001 experts?</h3>
+                <h3>Does 4ES Hub provide ISO consulting?</h3>
               <p>
-                Yes. 4ES Hub can help connect organizations with ISO 9001
-                certification and consulting partners while supporting the QMS
-                implementation in software.
+                No. 4ES Hub is open-source software. AI and the records in the
+                software have reduced the need for a consultant to write the
+                system. An accredited certification body still issues the
+                certificate.
               </p>
 
               <h3>Is QMS software required for ISO 9001 certification?</h3>
@@ -300,9 +299,9 @@
               <div class="bg-primary-50 border border-primary-100 rounded-2xl p-8 mt-10">
                 <h2 class="mt-0">Need ISO 9001 certification help?</h2>
                 <p>
-                  4ES Hub can help connect you with the right experts and give
-                  your team the QMS software foundation to move from planning to
-                  audit-ready execution.
+                  Implement in 4ES Hub. AI does the drafting a consultant used
+                  to sell. 4ES Hub does not consult. An accredited certification
+                  body still issues the certificate.
                 </p>
                 <div class="flex flex-wrap gap-3 mt-2">
                   <NuxtLink
@@ -347,9 +346,9 @@ const faqItems = [
       "Useful searches include ISO 9001 certification help, ISO 9001 consultant, ISO 9001 certification body, QMS implementation, ISO 9001 software, and quality management system software.",
   },
   {
-    question: "Can 4ES Hub connect me with ISO 9001 experts?",
+    question: "Does 4ES Hub provide ISO consulting?",
     answer:
-      "Yes. 4ES Hub can help connect organizations with ISO 9001 certification and consulting partners while supporting the QMS implementation in software.",
+      "No. 4ES Hub is software. AI and the system of record have reduced the need for a consultant to write the QMS. An accredited certification body still issues the certificate.",
   },
   {
     question: "Is QMS software required for ISO 9001 certification?",

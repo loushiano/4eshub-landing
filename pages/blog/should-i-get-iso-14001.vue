@@ -237,7 +237,7 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "How does 4ES Hub help once we decide to certify?",
       answer:
-        "4ES Hub handles ISO 14001 implementation in software and can connect you with EMS consultants and certification partners while your team runs the system in one platform.",
+        "4ES Hub is the software for the environmental system. AI has reduced the need for a consultant. 4ES Hub does not consult and does not issue the certificate.",
     },
   ],
 });

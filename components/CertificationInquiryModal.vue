@@ -118,20 +118,20 @@ const titleId = `cert-modal-title-${useId()}`;
 const emailId = `cert-modal-email-${useId()}`;
 
 const intentTitle = computed(() => {
-  if (props.intent === "consultant") return "Talk to a consultant";
+  if (props.intent === "consultant") return "Use the software";
   if (props.intent === "quote") return "Get a cost estimate";
-  return "Talk to a certification body";
+  return "About the certification audit";
 });
 
 const intentBody = computed(() => {
   const place = props.city ? ` in ${props.city}` : "";
   if (props.intent === "consultant") {
-    return `Leave your email and we will connect you with an ISO ${props.standard} consultant to help you implement${place}, then move you toward certification.`;
+    return `4ES Hub does not provide consulting. AI and the software do the ISO ${props.standard} drafting a consultant used to sell${place}. An accredited certification body still issues the certificate.`;
   }
   if (props.intent === "quote") {
-    return `Leave your email and we will help you get a realistic ISO ${props.standard} cost picture for your organization${place}.`;
+    return `Leave your email and we will help you get a realistic ISO ${props.standard} cost picture for your organization${place}. The software is free. The audit fee is charged by the certification body.`;
   }
-  return `Leave your email and we will connect you with an accredited certification partner for ISO ${props.standard}${place}.`;
+  return `An accredited certification body issues the ISO ${props.standard} certificate${place}. 4ES Hub is the software. It does not consult and does not issue the certificate.`;
 });
 
 const intentIcon = computed(() => {

@@ -239,7 +239,7 @@ const { faqItems } = useBlogArticleSeo({
     {
       question: "How does 4ES Hub help with ISO 45001?",
       answer:
-        "4ES Hub handles OH&S management system implementation in software—hazards, training, incidents, corrective actions, audits, and review—and can connect you with consultants and certification partners.",
+        "4ES Hub is the software for hazards, training, incidents, corrective actions, audits, and review. AI has reduced the need for a consultant. 4ES Hub does not consult and does not issue the certificate.",
     },
   ],
 });

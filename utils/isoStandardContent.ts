@@ -62,20 +62,20 @@ export type IsoStandardContent = {
 const iso9001Steps: CertificationStep[] = [
   {
     step: "1",
-    title: "Free consultation",
+    title: "Start in the software",
     description:
-      "Tell us about your organization, current quality practices, and certification goals. We match you with an accredited certification body that understands your industry.",
+      "Describe the organization in 4ES Hub. AI drafts the documented information a consultant used to write. 4ES Hub does not consult.",
     details: [
-      "No-obligation scoping call to define your QMS boundaries",
-      "Timeline and cost estimate for your certification journey",
-      "Introduction to a vetted ISO 9001 certification partner",
+      "Instructions and templates for the clauses you are implementing",
+      "AI drafts from how the work already runs",
+      "You review and approve every controlled record",
     ],
   },
   {
     step: "2",
     title: "Gap analysis & implementation",
     description:
-      "Your certification partner assesses your current state against ISO 9001:2015 and guides you through building or strengthening your Quality Management System.",
+      "Your team uses 4ES Hub to compare how you work with ISO 9001:2015. AI and the software do the implementation writing that used to require a consultant.",
     details: [
       "Structured gap analysis against clauses 4 through 10",
       "Implementation roadmap with clear milestones and ownership",
@@ -86,7 +86,7 @@ const iso9001Steps: CertificationStep[] = [
     step: "3",
     title: "Internal audit & readiness review",
     description:
-      "Before the official certification audit, your partner runs an internal audit to confirm your QMS is functioning and evidence is in place.",
+      "Before the official certification audit, run the internal audit in 4ES Hub so the evidence is already in the system.",
     details: [
       "Mock audit against the same criteria certification auditors use",
       "Corrective actions closed before Stage 1",
@@ -101,7 +101,7 @@ const iso9001Steps: CertificationStep[] = [
     details: [
       "Stage 1: documentation and readiness review",
       "Stage 2: on-site audit of processes, records, and effectiveness",
-      "Non-conformities addressed with partner support",
+      "Non-conformities are closed in the software before Stage 2",
     ],
   },
   {
@@ -153,20 +153,20 @@ const iso9001AuditAreas: AuditArea[] = [
 const iso14001Steps: CertificationStep[] = [
   {
     step: "1",
-    title: "Free consultation",
+    title: "Start in the software",
     description:
-      "Share your environmental goals, sites, and regulatory context. We connect you with an accredited certification body experienced in ISO 14001.",
+      "Describe the sites and environmental aspects in 4ES Hub. AI drafts the system a consultant used to write. 4ES Hub does not consult.",
     details: [
-      "Scoping call to define EMS boundaries and significant aspects",
-      "Timeline and cost estimate for environmental certification",
-      "Introduction to a vetted ISO 14001 certification partner",
+      "Aspects, obligations, and controls start in the software",
+      "AI drafts from how the operation already runs",
+      "You review and approve every controlled record",
     ],
   },
   {
     step: "2",
     title: "Gap analysis & implementation",
     description:
-      "Your partner evaluates your environmental practices against ISO 14001:2015 and guides implementation of your Environmental Management System.",
+      "Your team uses 4ES Hub to compare environmental practices with ISO 14001:2015. AI and the software replace the writing a consultant used to do.",
     details: [
       "Aspect and impact assessment with significance ratings",
       "Compliance obligation register and control measures",
@@ -192,7 +192,7 @@ const iso14001Steps: CertificationStep[] = [
     details: [
       "Stage 1: EMS documentation and readiness review",
       "Stage 2: on-site verification of aspects, controls, and records",
-      "Non-conformities addressed with partner support",
+      "Non-conformities are closed in the software before Stage 2",
     ],
   },
   {
@@ -244,20 +244,20 @@ const iso14001AuditAreas: AuditArea[] = [
 const iso45001Steps: CertificationStep[] = [
   {
     step: "1",
-    title: "Free consultation",
+    title: "Start in the software",
     description:
-      "Tell us about your workplace, hazards, and safety goals. We match you with an accredited certification body experienced in ISO 45001.",
+      "Describe the work and the hazards in 4ES Hub. AI drafts the system a consultant used to write. 4ES Hub does not consult.",
     details: [
-      "Scoping call to define OH&S boundaries and work activities",
-      "Timeline and cost estimate for health and safety certification",
-      "Introduction to a vetted ISO 45001 certification partner",
+      "Hazards, controls, and training start in the software",
+      "AI drafts from how the work already runs",
+      "You review and approve every controlled record",
     ],
   },
   {
     step: "2",
     title: "Gap analysis & implementation",
     description:
-      "Your partner assesses your OH&S practices against ISO 45001:2018 and guides implementation of your health and safety management system.",
+      "Your team uses 4ES Hub to compare health and safety practices with ISO 45001:2018. AI and the software replace the writing a consultant used to do.",
     details: [
       "Hazard identification and risk assessment with control hierarchy",
       "Legal and regulatory requirement register",
@@ -283,7 +283,7 @@ const iso45001Steps: CertificationStep[] = [
     details: [
       "Stage 1: OH&S documentation and readiness review",
       "Stage 2: on-site verification of hazards, controls, and records",
-      "Non-conformities addressed with partner support",
+      "Non-conformities are closed in the software before Stage 2",
     ],
   },
   {
@@ -341,22 +341,22 @@ export const ISO_STANDARD_CONTENT: Record<IsoStandardSlug, IsoStandardContent> =
     overviewIntro:
       "Want ISO 9001 certification? Here is what it costs, what it takes, and exactly what to do next—starting with a short readiness check.",
     cityIntroSuffix:
-      "Our certification partners work with organizations across North America to achieve ISO 9001 certification—handling gap analysis, implementation support, internal audits, and the official certification audit.",
+      "Organizations use 4ES Hub to implement ISO 9001. AI and the software do the gap analysis, documents, and internal-audit records that used to require a consultant. An accredited certification body still runs the certification audit.",
     certificationIntro:
-      "ISO 9001 is the world's most recognized quality management standard. Certification demonstrates that your organization consistently meets customer requirements and drives continual improvement. Our partner certification bodies guide you through every step—from your first consultation to holding a valid certificate.",
+      "ISO 9001 is the world's most recognized quality management standard. Certification shows that the organization meets customer requirements and improves the system. 4ES Hub is the software. AI has reduced the need for a consultant to write it. An accredited certification body issues the certificate.",
     certificationSteps: iso9001Steps,
     auditAreasHeading: "What certification auditors assess",
     auditAreasIntro:
-      "During your certification audit, auditors evaluate how your QMS addresses the core requirements of ISO 9001. Your certification partner prepares you for each of these areas:",
+      "During your certification audit, auditors evaluate how your QMS addresses the core requirements of ISO 9001. The records they sample are the ones you keep in the software:",
     auditAreas: iso9001AuditAreas,
     platformNote:
       "4ES Hub is open source and free. It helps you implement ISO 9001—draft documents, keep training, internal audits, and nonconformities in one place, then stay audit-ready after the certificate. You keep your own data.",
-    partnerSectionHeading: "Accredited certification partners",
+    partnerSectionHeading: "The audit is still a certification body",
     partnerSectionBody:
-      "We work with vetted, accredited certification bodies and ISO 9001 consultants who guide organizations from initial assessment through certification. Leave your email and we will connect you with the right partner for your industry and location.",
-    ctaHeading: "Start with readiness—then we connect you",
+      "4ES Hub does not consult and does not issue certificates. AI and the software have reduced the need for a consultant to write the system. An accredited certification body still runs Stage 1 and Stage 2.",
+    ctaHeading: "Start in the software",
     ctaBody:
-      "Take the free questionnaire. If you are audit-ready, we introduce a certification body. If not, we introduce a consultant to help you implement, then get you to the certification body.",
+      "Take the readiness questionnaire, then implement in 4ES Hub. AI does the drafting a consultant used to sell. An accredited certification body audits when the system is ready. 4ES Hub does not introduce consultants.",
     costHeading: "How much does ISO 9001 certification cost?",
     costIntro:
       "There is no single price—cost depends on company size, sites, and whether you need help building the QMS first. Most budgets have two parts: implementation (if needed) and the certification body audit.",
@@ -416,15 +416,15 @@ export const ISO_STANDARD_CONTENT: Record<IsoStandardSlug, IsoStandardContent> =
       },
       {
         step: "2",
-        title: "If you are ready → certification body",
+        title: "If you are ready → sit the audit",
         description:
-          "We introduce you to an accredited third-party certification body to plan and run your certification audit.",
+          "An accredited certification body plans and runs the certification audit. 4ES Hub does not issue the certificate.",
       },
       {
         step: "3",
-        title: "If you are not ready → consultant, then the body",
+        title: "If you are not ready → implement in the software",
         description:
-          "We connect you with a consultant to help implement your QMS. When you are ready, we introduce the certification body for the official audit.",
+          "Use 4ES Hub and AI to build the quality system. That is the work a consultant used to write. When the records are real, an accredited certification body can audit.",
       },
     ],
   },
@@ -436,22 +436,22 @@ export const ISO_STANDARD_CONTENT: Record<IsoStandardSlug, IsoStandardContent> =
     overviewIntro:
       "Want ISO 14001 certification? Here is what it costs, what it takes, and exactly what to do next—starting with a short readiness check.",
     cityIntroSuffix:
-      "Our certification partners work with organizations across North America to achieve ISO 14001 certification—handling aspect assessment, implementation support, internal audits, and the official certification audit.",
+      "Organizations use 4ES Hub to implement ISO 14001. AI and the software hold the aspects, obligations, and audit records that used to live in a consultant's folders. An accredited certification body still runs the certification audit.",
     certificationIntro:
-      "ISO 14001 is the leading environmental management standard. Certification demonstrates that your organization manages environmental aspects, meets compliance obligations, and commits to continual environmental improvement. Our partner certification bodies guide you through every step of the journey.",
+      "ISO 14001 is the leading environmental management standard. Certification shows that the organization manages environmental aspects and compliance obligations. 4ES Hub is the software. AI has reduced the need for a consultant to write the system. An accredited certification body issues the certificate.",
     certificationSteps: iso14001Steps,
     auditAreasHeading: "What certification auditors assess",
     auditAreasIntro:
-      "During your certification audit, auditors evaluate how your EMS addresses the core requirements of ISO 14001. Your certification partner prepares you for each of these areas:",
+      "During your certification audit, auditors evaluate how your EMS addresses the core requirements of ISO 14001. The records they sample are the ones you keep in the software:",
     auditAreas: iso14001AuditAreas,
     platformNote:
       "4ES Hub is open source and free. It helps you implement ISO 14001—keep aspects, compliance obligations, incidents, and audits in one system instead of paying a consultant to babysit folders. You keep your own data.",
-    partnerSectionHeading: "Accredited certification partners",
+    partnerSectionHeading: "The audit is still a certification body",
     partnerSectionBody:
-      "We work with vetted, accredited certification bodies and ISO 14001 consultants who guide organizations from initial assessment through certification. Leave your email and we will connect you with the right partner for your industry and location.",
-    ctaHeading: "Start with readiness—then we connect you",
+      "4ES Hub does not consult and does not issue certificates. AI and the software have reduced the need for a consultant to write the environmental system. An accredited certification body still runs Stage 1 and Stage 2.",
+    ctaHeading: "Start in the software",
     ctaBody:
-      "Take the free questionnaire. If you are audit-ready, we introduce a certification body. If not, we introduce a consultant to help you implement, then get you to the certification body.",
+      "Take the readiness questionnaire, then implement in 4ES Hub. AI does the drafting a consultant used to sell. An accredited certification body audits when the system is ready. 4ES Hub does not introduce consultants.",
     costHeading: "How much does ISO 14001 certification cost?",
     costIntro:
       "EMS certification cost depends on sites, environmental complexity, and whether you need help building the system first. Budget separately for implementation (if needed) and the certification body audit.",
@@ -513,13 +513,13 @@ export const ISO_STANDARD_CONTENT: Record<IsoStandardSlug, IsoStandardContent> =
         step: "2",
         title: "If you are ready → certification body",
         description:
-          "We introduce you to an accredited third-party certification body for your EMS certification audit.",
+          "An accredited certification body plans and runs the environmental certification audit. 4ES Hub does not issue the certificate.",
       },
       {
         step: "3",
-        title: "If you are not ready → consultant, then the body",
+        title: "If you are not ready → implement in the software",
         description:
-          "We connect you with a consultant to help implement your EMS, then introduce the certification body when you are ready to certify.",
+          "Use 4ES Hub and AI to build the environmental system. That is the work a consultant used to write. When the records are real, an accredited certification body can audit.",
       },
     ],
   },
@@ -531,22 +531,22 @@ export const ISO_STANDARD_CONTENT: Record<IsoStandardSlug, IsoStandardContent> =
     overviewIntro:
       "Want ISO 45001 certification? Here is what it costs, what it takes, and exactly what to do next—starting with a short readiness check.",
     cityIntroSuffix:
-      "Our certification partners work with organizations across North America to achieve ISO 45001 certification—handling hazard identification, implementation support, internal audits, and the official certification audit.",
+      "Organizations use 4ES Hub to implement ISO 45001. AI and the software hold the hazards, training, and incident records that used to require a consultant. An accredited certification body still runs the certification audit.",
     certificationIntro:
-      "ISO 45001 is the international standard for occupational health and safety management. Certification demonstrates that your organization proactively manages workplace hazards, protects workers, and drives continual safety improvement. Our partner certification bodies guide you through every step.",
+      "ISO 45001 is the international standard for occupational health and safety management. Certification shows that the organization manages workplace hazards. 4ES Hub is the software. AI has reduced the need for a consultant to write the system. An accredited certification body issues the certificate.",
     certificationSteps: iso45001Steps,
     auditAreasHeading: "What certification auditors assess",
     auditAreasIntro:
-      "During your certification audit, auditors evaluate how your OH&S management system addresses the core requirements of ISO 45001. Your certification partner prepares you for each of these areas:",
+      "During your certification audit, auditors evaluate how your OH&S management system addresses the core requirements of ISO 45001. The records they sample are the ones you keep in the software:",
     auditAreas: iso45001AuditAreas,
     platformNote:
       "4ES Hub is open source and free. It helps you implement ISO 45001—keep hazards, training, incidents, and audits in one system so staying certified does not depend on a yearly consulting retainer. You keep your own data.",
-    partnerSectionHeading: "Accredited certification partners",
+    partnerSectionHeading: "The audit is still a certification body",
     partnerSectionBody:
-      "We work with vetted, accredited certification bodies and ISO 45001 consultants who guide organizations from initial assessment through certification. Leave your email and we will connect you with the right partner for your industry and location.",
-    ctaHeading: "Start with readiness—then we connect you",
+      "4ES Hub does not consult and does not issue certificates. AI and the software have reduced the need for a consultant to write the health and safety system. An accredited certification body still runs Stage 1 and Stage 2.",
+    ctaHeading: "Start in the software",
     ctaBody:
-      "Take the free questionnaire. If you are audit-ready, we introduce a certification body. If not, we introduce a consultant to help you implement, then get you to the certification body.",
+      "Take the readiness questionnaire, then implement in 4ES Hub. AI does the drafting a consultant used to sell. An accredited certification body audits when the system is ready. 4ES Hub does not introduce consultants.",
     costHeading: "How much does ISO 45001 certification cost?",
     costIntro:
       "OH&S certification cost depends on workforce size, hazard profile, and whether you need help implementing the system. Plan for implementation support (if needed) plus the certification body audit.",
@@ -608,13 +608,13 @@ export const ISO_STANDARD_CONTENT: Record<IsoStandardSlug, IsoStandardContent> =
         step: "2",
         title: "If you are ready → certification body",
         description:
-          "We introduce you to an accredited third-party certification body for your OH&S certification audit.",
+          "An accredited certification body plans and runs the health and safety certification audit. 4ES Hub does not issue the certificate.",
       },
       {
         step: "3",
-        title: "If you are not ready → consultant, then the body",
+        title: "If you are not ready → implement in the software",
         description:
-          "We connect you with a consultant to help implement your OH&S system, then introduce the certification body when you are ready to certify.",
+          "Use 4ES Hub and AI to build the health and safety system. That is the work a consultant used to write. When the records are real, an accredited certification body can audit.",
       },
     ],
   },
@@ -636,7 +636,7 @@ export function buildCityPageDescription(
   cityName: string,
   systemName: string,
 ): string {
-  return `ISO ${standard} certification in ${cityName}: see cost drivers, what it takes, and next steps for your ${systemName}. Check readiness, then connect with a consultant or certification body.`;
+  return `ISO ${standard} certification in ${cityName}: see what it takes and the next steps for your ${systemName}. Implement in 4ES Hub. An accredited certification body runs the audit.`;
 }
 
 export function buildCityH1(standard: IsoStandardSlug, cityName: string): string {

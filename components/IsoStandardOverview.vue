@@ -93,12 +93,11 @@
                 fish, and you feed him for a lifetime.
               </blockquote>
               <p class="text-gray-700 leading-relaxed mb-0">
-                Paying a consultant to write your ISO {{ standard }} system is
-                the fish: you get documents for a while, then you are hungry
-                again at the next audit. 4ES Hub uses AI so your team
-                implements the system themselves. Bring a consultant in for a
-                few hours of review—not weeks of writing—because the AI
-                already did the heavy lift.
+                Paying a consultant to write your ISO {{ standard }} system used
+                to be the whole project. 4ES Hub uses AI so your team implements
+                the system themselves. The need for a consultant is smaller
+                because the drafting and the records are already in the
+                software.
               </p>
             </div>
           </div>
@@ -112,7 +111,7 @@
               <span class="quick-link-label">{{ isCheapPath ? "Approach" : "Cost" }}</span>
               <span class="quick-link-text">{{
                 isCheapPath
-                  ? "AI first, then a few consultant hours"
+                  ? "AI and software, fewer consultants"
                   : "What certification usually costs"
               }}</span>
             </a>
@@ -122,7 +121,7 @@
             </a>
             <a href="#next-steps" class="quick-link">
               <span class="quick-link-label">Next steps</span>
-              <span class="quick-link-text">Questionnaire → partner intro</span>
+              <span class="quick-link-text">Questionnaire, then the software</span>
             </a>
           </div>
         </div>
@@ -136,12 +135,11 @@
                 Don't buy the fish. Learn to run the system.
               </h2>
               <p class="section-body">
-                Traditional ISO {{ standard }} consulting sells you hours: someone
-                else writes the procedures, you pay for the project, and your
-                team still cannot run the system a year later. The cheaper
-                path is to implement with AI, then use a consultant only where
-                an expert still matters—review, gaps, and audit coaching—in a
-                few hours, not a full writing engagement.
+                Traditional ISO {{ standard }} consulting sold hours: someone
+                else wrote the procedures, and the team still could not run the
+                system a year later. AI and 4ES Hub do that writing. The need
+                for a consultant is smaller. An accredited certification body
+                still runs the audit.
               </p>
               <div class="info-panel mb-8">
                 <p class="info-panel-label">Give a man a fish…</p>
@@ -149,8 +147,8 @@
                   Give a man a fish, and you feed him for a day. Teach a man
                   to fish, and you feed him for a lifetime. 4ES Hub AI is the
                   fishing lesson: your people draft, own, and operate ISO
-                  {{ standard }}. A consultant still helps—just not as the
-                  person who types every document.
+                  {{ standard }}. A consultant is less necessary because the
+                  software already holds the drafts and the records.
                 </p>
               </div>
               <div class="space-y-4">
@@ -163,13 +161,14 @@
                   <p>{{ factor.description }}</p>
                 </div>
               </div>
-              <button
-                type="button"
-                class="btn-secondary mt-8"
-                @click="openInquiry('consultant')"
+              <a
+                href="https://app.4eshub.com"
+                class="btn-secondary mt-8 inline-flex"
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                Ask about a few hours of consultant review
-              </button>
+                Use the software
+              </a>
             </template>
             <template v-else>
               <h2 class="section-title">{{ content.costHeading }}</h2>
@@ -245,13 +244,14 @@
                   Start the readiness questionnaire
                   <i class="fa-solid fa-arrow-right ml-2"></i>
                 </NuxtLink>
-                <button
-                  type="button"
+                <a
+                  href="https://app.4eshub.com"
                   class="btn-secondary"
-                  @click="openInquiry('consultant')"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
-                  Talk to a consultant
-                </button>
+                  Use the software
+                </a>
               </div>
             </div>
 
@@ -345,9 +345,9 @@ const cheapPathFactors = [
     description: `4ES Hub drafts and structures your ISO ${props.standard} documented information so your team is building a working system—not waiting on a binder from a consultant.`,
   },
   {
-    title: "Consultants in hours, not a writing project",
+    title: "The software does the writing",
     description:
-      "You still want an expert to review context, clause fit, and evidence. That is a few focused hours because the first draft already exists—not weeks of paid writing.",
+      "AI in 4ES Hub drafts the documented information. The need for a consultant is smaller because that writing is no longer a separate project.",
   },
   {
     title: "The certification body still audits",
@@ -361,18 +361,18 @@ const nextSteps = computed(() => {
     if (step.step !== "3") return step;
     return {
       ...step,
-      title: "If you are not ready → AI first, then a few consultant hours",
-      description: `Use 4ES Hub AI to implement your ISO ${props.standard} system. Bring a consultant in only to review and close gaps—then we introduce the certification body for the official audit.`,
+      title: "If you are not ready → implement in the software",
+      description: `Use 4ES Hub AI to implement your ISO ${props.standard} system. That is the work a consultant used to write. An accredited certification body runs the official audit when the records are real.`,
     };
   });
 });
 const platformNote = computed(() => {
   if (!isCheapPath.value) return content.platformNote;
-  return `4ES Hub AI helps your team implement ISO ${props.standard} and keep it running. Use a consultant for a few hours of review instead of a long writing engagement, then stay audit-ready after the certificate.`;
+  return `4ES Hub AI helps your team implement ISO ${props.standard} and keep it running. The need for a consultant is smaller because the software holds the drafts and the records.`;
 });
 const ctaBody = computed(() => {
   if (!isCheapPath.value) return content.ctaBody;
-  return "Take the free questionnaire. If you are audit-ready, we introduce a certification body. If not, implement with AI first, use a consultant for a few hours of review, then we introduce the certification body.";
+  return "Take the readiness questionnaire, then implement in 4ES Hub. AI does the drafting a consultant used to sell. An accredited certification body audits when the system is ready.";
 });
 
 function openInquiry(intent: InquiryIntent) {
