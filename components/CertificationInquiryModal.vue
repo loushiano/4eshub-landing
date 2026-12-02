@@ -129,9 +129,9 @@ const intentBody = computed(() => {
     return `4ES Hub does not provide consulting. AI and the software do the ISO ${props.standard} drafting a consultant used to sell${place}. An accredited certification body still issues the certificate.`;
   }
   if (props.intent === "quote") {
-    return `Leave your email and we will help you get a realistic ISO ${props.standard} cost picture for your organization${place}. The software is free. The audit fee is charged by the certification body.`;
+    return `Leave your email and we will help you get a realistic ISO ${props.standard} cost picture for your organization${place}.`;
   }
-  return `An accredited certification body issues the ISO ${props.standard} certificate${place}. 4ES Hub is the software. It does not consult and does not issue the certificate.`;
+  return `An accredited certification body issues the ISO ${props.standard} certificate${place}.`;
 });
 
 const intentIcon = computed(() => {
